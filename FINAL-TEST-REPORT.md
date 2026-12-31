@@ -1,19 +1,11 @@
-# AgentRepro v0.1.0-alpha 最终测试报告
+# Public package verification
 
-**通过本地发布检查，等待公开授权。** 本轮没有新增功能或运行真实 CLI 实验。#65857 已在真实 Codex CLI 上成功复现，公开版正式支持。#71611 已在内部 Codex CLI 0.180.0 交互式 TUI 复现核心现象，因原始材料的再分发许可尚未确认，公开版只提供历史证据复核，暂不提供独立复跑。
+The public test suite ran in a clean directory on **Node.js 24.22.3**. It discovered 255 tests. **254 passed, 0 failed, and 1 was skipped** in 39.837 seconds. The skipped test compares the original #71611 scripts and configuration against the upstream issue. Those fixtures are excluded pending confirmation of redistribution rights.
 
-## 公开版全量测试
+[Raw test output](acceptance/public-release.txt) · [Original verification report in Chinese](FINAL-TEST-REPORT.zh-CN.md)
 
-从公开源码快照解出空目录，确认没有 node_modules 和 targets，使用独立 HOME、最小化环境和 Node.js v24.22.3 执行 node --test。共 255 项，通过 254 项，失败 0 项，取消 0 项，跳过 1 项，耗时 39,837.021728 毫秒。唯一跳过项是 exact upstream scripts, wrapper and config，依赖未随包分发的 #71611 原件。[原始输出](acceptance/public-release.txt)包含版本与测试结果。此前的[验收报告](ACCEPTANCE.md)保留前次测试与安装记录。
+## Offline checks
 
-## 离线复核
+The original 14 SDK captures rebuilt the saved JSON and Markdown summaries byte for byte. The parallel and serial acceptance batches each contained 12 captures. Their summaries matched the saved files. Four targeted retries matched their recorded structured results. The historical #71611 TUI results also matched.
 
-从另一份干净副本复核。#65857 原始 SDK 主试验和补测合计 14 份，重建结果为 BOTH_OK 6 份、CLOSED_CHAIN 6 份、NOT_EXERCISED 2 份。结果 JSON 与 Markdown 表均和保存版本逐字节一致。sdk-4 导出的 stderr 含 8,388,608 字节超限关闭警告。既有并行和串行验收各 12 份也逐字节一致，4 份定向补测的结构化结果一致。早期手写服务对照和 #71611 的 0.180.0 TUI 历史结果均通过离线比对。上述数量来自历史记录，不计为新实验。
-
-## 公开包核查
-
-- README 的快速复核与单条证据导出在本地执行。检查安装命令、相对链接、版本和原件限制。未重新下载依赖或执行安装实验。
-- 根许可为 MIT。核对上游案例署名与源码摘要。MCP core、server 和 Zod 三个依赖的许可副本均与压缩包内原文逐字节一致，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
-- 检查 GitHub Actions 工作流的 YAML、只读权限、测试命令与结果差异检查。工作流使用 Node 24 主版本，本轮本地固定为 24.22.3。未运行 GitHub 托管 CI。
-- 对普通文件、SDK 压缩包成员、合成 gzip 和嵌入记录执行凭据模式扫描。复核命中项为 npm 公开构建路径、测试样例、隔离路径及模拟 passwd，未发现真实凭据。模式扫描不能保证识别所有秘密。
-- SHA256SUMS 覆盖除自身以外的归档文件。解包后先运行 sha256sum --quiet -c SHA256SUMS，再按 [README](README.md) 复核。压缩包摘要另存于同名 .sha256 文件。
+The release review checked the SDK archive licenses, attribution, checksums and workflow configuration. The recorded test counts come from the public source verification run. The English edition changes documentation and its checksum manifest only. Hosted CI results are available on the [Actions page](https://github.com/alexye325/AgentRepro/actions) when a run has completed.

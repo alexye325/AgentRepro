@@ -1,13 +1,14 @@
-# AgentRepro v0.1.0-alpha
+# Project status · v0.1.0-alpha
 
-#65857 已在真实 Codex CLI 上成功复现，本版正式支持离线复核与隔离复跑。#71611 的核心现象已在内部 Codex CLI 0.180.0 交互式 TUI 环境复现。原始材料的再分发许可尚未确认，公开版暂不提供独立复跑，仍可离线复核已有证据。当前安装、测试和证据入口见 [README](README.md) 与 [验收报告](ACCEPTANCE.md)。
+**#65857 is supported.** The original SDK experiment reproduced the failure on real Codex CLI releases. Users can inspect the evidence offline and repeat the four configurations on Linux x86-64.
 
-本轮仅修订公开说明、重新执行公开包测试与离线证据复核。详见[最终测试报告](FINAL-TEST-REPORT.md)。未新增功能或重跑真实实验，尚未公开发布。
+**#71611 was reproduced internally** in the Codex CLI 0.180.0 interactive TUI. The public package supports historical evidence review. Redistribution rights for the original issue fixtures remain unconfirmed, so independent reruns are unavailable.
 
-## 历史记录 · SDK v2 初次验收
+## Milestones
 
-**GO · 原案例 SDK v2 复现实验已进入独立审查。** 12 次主试验，2 次串行补测。两组默认共享各 3 次连续失败，0.174.0 关闭共享 3 次双成功。0.172.0 主试验 2 次未触发，单列保留。详见 TEST-REPORT.md。
+1. Built synthetic tests for line limits, request correlation, lifecycle evidence and verdict precedence.
+2. Ran 24 real CLI controls with a hand-written MCP server. Those controls did not exhibit the failure.
+3. Repeated the experiment with the upstream TypeScript SDK v2 fixture. The original matrix included 12 trials and two follow-ups. See [results](RESULTS.md).
+4. Verified the public package with Node.js 24.22.3. See [test details](FINAL-TEST-REPORT.md).
 
-Node 24.22.3 全量 207 项通过。历史证据验证器已改为使用采集环境。真实 CLI 使用隔离的本地 Responses 和 MCP，未访问真实模型。尚未定位最早版本或唯一原因，未对外提交。
-
-历史基线按顺序为合成分析、Linux 隔离预检、手写服务 24 次对照、原案例 SDK v2 实验。旧结果见 stage/previous-report.md。
+The English documentation edition uses the same code and historical evidence. Release publication and hosted CI status are tracked on GitHub.

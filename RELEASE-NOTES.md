@@ -1,14 +1,33 @@
-# AgentRepro v0.1.0-alpha
+AgentRepro v0.1.0-alpha supports offline evidence review and isolated reproduction of [OpenAI Codex #65857](https://github.com/openai/codex/issues/65857) on **Linux x86-64 with Node.js 24**. It uses a real Codex CLI, a local scripted Responses API, and an MCP server built with the TypeScript SDK v2. No API key or live model is required.
 
-首个公开发布候选包，适用于 Linux x86-64 和 Node 24。#65857 已在真实 Codex CLI 上成功复现，本版正式支持离线复核与隔离复跑。[查看实验报告](TEST-REPORT.md)。
+## What we reproduced
 
-- 支持从已保存的 CLI、脚本化 Responses 和 SDK 证据离线重建结果，也可以在 Bubblewrap 内重跑原四组对照。原始大正文、帧、回调、警告和会话记录均保留。
-- 合并三处重复的 gzip 和 SHA-256 打包逻辑。CLI 下载器在提取前核验固定包摘要。SDK 实验默认串行，降低工具尚未就绪的风险。没有添加新的版本、实验条件或重试成功规则。
-- 修正缺少 SDK 管道记录导致整批汇总中断的问题。明确未触发时记录 NOT_EXERCISED，缺失关键成功证据时为 INCONCLUSIVE。摘要错误仍会阻断复核。
-- #71611 的核心现象已在内部 Codex CLI 0.180.0 交互式 TUI 环境复现。原始材料的再分发许可尚未确认，公开版暂不提供独立复跑，仍可离线复核已有证据。[查看复现范围](REPORT-71611.md)。
+In the original SDK trials, Codex CLI 0.173.0 and 0.174.0 with default settings each logged an 8 MiB line-limit warning in all three runs. After the tool attempted to return 9,000,000 bytes of text, both the large call and the follow-up weather call reported `Transport closed`.
 
-## 已知限制
+With MCP connection sharing disabled on 0.174.0, all three runs returned `Oslo: 21C`. On 0.172.0, one initial run and two follow-up runs completed both calls. The other two initial runs never triggered the large response.
 
-首次请求可能早于工具发现。串行不能保证消除这种情况。每组样本量有限，结果依赖具体版本、工具握手和配置。记录的是 SDK 尝试写出的原帧，EPIPE 后的实际交付长度未知。CLI 的 0 退出码不能证明工具成功。哈希只能检查一致性，不能为执行主机背书。
+[Read the original experiment report](https://github.com/alexye325/AgentRepro/blob/v0.1.0-alpha/RESULTS.md)
 
-从 [安装说明](INSTALL.md) 开始。详见 [验收报告](ACCEPTANCE.md) 和 [第三方声明](THIRD_PARTY_NOTICES.md)。本包没有配置自动发布。
+## Evidence and reliability
+
+- Review captured CLI output, SDK frames, write callbacks, transport warnings, and tool results offline. Rerun the four configurations in Bubblewrap.
+- The runner verifies CLI archive digests before extraction and runs SDK trials sequentially to reduce startup races.
+- Missing pipe records no longer interrupt the entire comparison. Runs that demonstrably missed the trigger are marked `NOT_EXERCISED`. Missing evidence needed to establish success yields `INCONCLUSIVE`. Digest mismatches still block verification.
+
+## Known limitations
+
+Tool discovery can finish after the first request. The small sample sizes and differences in protocol negotiation limit conclusions about causality. Captured frames show what the SDK attempted to write. The number of bytes delivered before `EPIPE` is unknown. A zero CLI exit code alone cannot establish tool success. Hashes verify consistency with the recorded evidence.
+
+We also reproduced the core behavior of [Codex #71611](https://github.com/openai/codex/issues/71611) internally in the Codex CLI 0.180.0 interactive TUI. The public package supports offline review only for this case. Independent reruns require original fixtures whose redistribution rights remain unconfirmed.
+
+## Verification
+
+The public test suite ran on Node.js 24.22.3. Of 255 tests, 254 passed, 0 failed, and 1 was skipped because it requires the original #71611 fixtures.
+
+Download the attached `AgentRepro-v0.1.0-alpha.tar.gz` and its matching `.sha256` file. In the download directory, run:
+
+```bash
+sha256sum -c AgentRepro-v0.1.0-alpha.tar.gz.sha256
+```
+
+[Installation](https://github.com/alexye325/AgentRepro/blob/v0.1.0-alpha/INSTALL.md) · [Final test report](https://github.com/alexye325/AgentRepro/blob/v0.1.0-alpha/FINAL-TEST-REPORT.md) · [Third-party notices](https://github.com/alexye325/AgentRepro/blob/v0.1.0-alpha/THIRD_PARTY_NOTICES.md)
