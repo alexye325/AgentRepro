@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/Koobi33/seams-lab",
+  "snapshot": "de24a3c4515d912dcbfc6b63fcab3329290fce51",
+  "commitDate": "2026-12-30T15:15:14Z",
+  "subject": "repro: OpenAI Agents SDKs, client snapshot option (JS) and a failed snapshot save at a pause (Python)",
+  "path": "repro/codex-mcp-8mib",
+  "archiveSha256": "e0c4ae863260403a8835922064a1df709a54253751388b7f03ec08ca7cbd285c",
+  "files": {
+    "LICENSE": "77733a4e3b0997eaeb452c6f34656bc0ed28bbbd5cbdbd6eb66c86b5a7e0e738",
+    "README.md": "5313d47b883dda5c68b4f08231cbd2e6d03fc76ae48d0837e6374c2717bff6af",
+    "model.mjs": "5637087efd222b8ee867c4bbbf21b92b3d675f19996fe0ab86305d82509ad343",
+    "server.mjs": "994277bde256c3f8b807941ae1e4d98a602eb29abd75b47f3411704141bd3e3c",
+    "run.sh": "a88db14752aae567ece3efaa7125343be19d9b283f055c0bc76eb26e8baf0bed",
+    "package.json": "b404c29908fca71104aceaac7932d6cfb33c25b70302343b3feeba944d62b1b3",
+    "package-lock.json": "8e910c0e24c38b86f3c9a0a1cb8b22035f176022a46208f51eb37b7c578c7b41"
+  }
+}

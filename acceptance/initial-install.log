@@ -1,0 +1,27 @@
+v24.22.3
+Linux 6.18.64 x86_64
+bubblewrap 0.12.0
+@modelcontextprotocol/core 2.4.0 sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==
+@modelcontextprotocol/server 2.4.0 sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==
+zod 4.6.7 sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
+0.172.0 sha512-YJq6Wz3PFXV5LZ0OQc3/o+gpM3pLmQ/8n8uM2zF/m0O/8zED+uSPT8Ln1KGRrqR8Q6eon9YdWlhueAunVTZ+eg==
+targets/0.172.0/codex: OK
+0.173.0 sha512-1iXZmfXdp3fWRIAeqrExaXVubw695SpJS/HEMM7dfwTVkUdbGK1fVLkQIFT68HNwOAUkHZpvjEDargiRzNfBAg==
+targets/0.173.0/codex: OK
+0.174.0 sha512-QLkH+KleMFfkEZpVojdhbJkjSKpVi01CHu43KM8aeQ/prbp+6q1184cs061kFRdpSVI94xnKG85+iVfXAj0L8Q==
+targets/0.174.0/codex: OK
+{"version":"probe","net":"net:[4026532456]","pid":"pid:[4026532452]","interfaces":{"lo":[{"address":"127.0.0.1","netmask":"255.0.0.0","family":"IPv4","mac":"00:00:00:00:00:00","internal":true,"cidr":"127.0.0.1/8"},{"address":"::1","netmask":"ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff","family":"IPv6","mac":"00:00:00:00:00:00","internal":true,"cidr":"::1/128","scopeid":0}]},"routes":"Iface\tDestination\tGateway \tFlags\tRefCnt\tUse\tMetric\tMask\t\tMTU\tWindow\tIRTT                                                       \n","root":["bin","dev","home","lab","lib","lib64","proc","src","tmp","work"],"keys":["PATH","HOME","CODEX_HOME","TMPDIR","PWD"],"caps":["CapEff:\t0000000000000000","CapBnd:\t0000000000000000","NoNewPrivs:\t1"]}
+{"egress":"ENETUNREACH","loopback":{"address":"127.0.0.1","port":33243,"released":true,"responded":true}}
+file:///workspace/alpha-build/clean/lab/review.mjs:6
+  const b=gunzipSync(Buffer.from(p.gz,'base64'),{maxOutputLength:32000000})
+                                   ^
+
+TypeError: Cannot read properties of undefined (reading 'gz')
+    at unpack (file:///workspace/alpha-build/clean/lab/review.mjs:6:36)
+    at inspectSdk (file:///workspace/alpha-build/clean/lab/sdk-review.mjs:42:23)
+    at file:///workspace/alpha-build/clean/lab/sdk-compare.mjs:12:11
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

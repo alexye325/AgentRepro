@@ -1,0 +1,13 @@
+{
+  "source": "SYNTHETIC",
+  "caseId": "echo-01",
+  "runId": "trial1",
+  "binary": "Node.js v24.22.3",
+  "identity": {
+    "executionNonce": "d1c7e835-c52d-4fdd-8153-8dbda12d4505",
+    "caseFileSha256": "84dbca1cf3f512e5592b108b6da3f10e732be28fc23b8f7d2da4029ed565dafb",
+    "binarySha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "environmentFingerprint": "8ce837de06fd248d250cbac853aef2c8437e1bc6a06c5ffed281fea7b7ce6fa5"
+  },
+  "status": "RECOVERED"
+}

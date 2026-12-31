@@ -1,0 +1,7 @@
+{
+  "title": "CLI 0.180.0: stdio MCP wrapper (npm exec) that exits is left as a zombie; its orphaned grandchild keeps serving over pipes codex still holds",
+  "html_url": "https://github.com/openai/codex/issues/71611",
+  "updated_at": "2026-12-31T05:51:09Z",
+  "created_at": "2026-12-29T17:12:07Z",
+  "number": 71611
+}

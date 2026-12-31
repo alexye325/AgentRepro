@@ -1,0 +1,10 @@
+{"probe":{"actual":"codex-cli 0.180.0","flags":["--disable","daemon_auto_start","--no-alt-screen"],"default":"daemon_auto_start                        stable             true","disabled":"daemon_auto_start                        stable             false"},"inputs":{"targets/0.180.0/cli.tgz":"VERIFIED","targets/0.180.0/codex":"VERIFIED","/usr/bin/tmux":"ENOENT","/usr/local/bin/tmux":"ENOENT","targets/tmux/usr/bin/tmux":"PRESENT_UNREVIEWED","case71611/tui/original/issue.md":"PRESENT_UNREVIEWED","case71611/tui/original/fake_mcp.py":"PRESENT_UNREVIEWED","case71611/tui/original/npmwrap.sh":"PRESENT_UNREVIEWED","case71611/tui/original/config.toml":"PRESENT_UNREVIEWED"},"status":"READY","scope":"input inventory only; isolation launcher checks pinned hashes"}
+normal-1 captured 7d93b43dd8180b95bdcad189e809bfabfec55ea7efb563ce89f16548cc699971
+SIGKILL-1 captured 54e5db6fbe31a301fe54d466b99f829d28847ad4168fc97af9f54824202aebc8
+SIGTERM-1 captured 9864cc345acb8e3cbfc8c86c1f77e9f6496c3e64c90d91387beacc0f1b2204a5
+normal-2 captured 3ca864f098775ec791158d781ceb05fbe57093327642227e343e5379ac895bc5
+SIGKILL-2 captured 511f912ca46cc1ab1828c05ae95bc397d578242bcbf6dd2427a63f49da5c288a
+SIGTERM-2 captured 734f225dcf929c50945af4c9b325bddcfeb504c0744f58fa32c6d667c8aaea02
+normal-3 captured c727950128ac97cabbb22a91f498ff7c232dadf38838c60b5adff5b0c7ac4d3c
+SIGKILL-3 captured 4d299edd737c2144f22f2e4e006a5d01aae8b66f4fe4e769e4d38ee9973228ca
+SIGTERM-3 captured 1c7656ec13cf7026dfc072b2f175536c5d9a365076cbd2a732f86dfce502fc03

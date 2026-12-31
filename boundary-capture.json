@@ -1,0 +1,151 @@
+[
+  {
+    "dir": "synthetic-evidence/9174f5a8-9961-420b-8dc7-87b1b60b8589",
+    "digest": "5994cfe056a4ca56904ac5baf74eae6c29c66e5a5cca3b3322732410e1f57792",
+    "plannedLineBytes": 8388607,
+    "status": "OK",
+    "events": 12,
+    "files": {
+      "raw-stdout.bin": {
+        "size": 8388608,
+        "sha256": "72f4c9888098516812d0e5c8c0ab84f084d331234247dc56db070b0bff4af5e5"
+      },
+      "raw-stderr.bin": {
+        "size": 124,
+        "sha256": "88ff58d6aeba02544c73978e86f863e007f7a9e93d868253f218b5859cd3804a"
+      },
+      "normalized-events.jsonl": {
+        "size": 8393520,
+        "sha256": "3dd834864033b46265ee87abb3346e7c4957500fbd54febd32115b4720a2fda6"
+      },
+      "report.md": {
+        "size": 835,
+        "sha256": "7de29e55150e1ef00c9cbfcb0604c0646f1c46d80797caf06572aa119c680582"
+      }
+    },
+    "transport": {
+      "plannedBytes": 8388608,
+      "submittedBytes": 8388608,
+      "callbackBytes": 8388608,
+      "observedStdoutBytes": 8388608,
+      "observedStderrBytes": 124,
+      "frames": [
+        {
+          "type": "integration",
+          "seq": 2,
+          "generation": 1,
+          "connection": "conn-7c2d297b-8977-4515-8bf2-eaad0719bef1",
+          "instance": "proc-8a5aab3c-0fc9-44e4-b4a5-97026749a28e",
+          "kind": "frame",
+          "status": "ACCEPTED_SUBSET",
+          "id": 1,
+          "isError": false,
+          "response": true,
+          "responseLineBytes": 8388607,
+          "responseFrameBytes": 8388608,
+          "responseFrameSha256": "72f4c9888098516812d0e5c8c0ab84f084d331234247dc56db070b0bff4af5e5",
+          "includesLF": true,
+          "expectedId": 1
+        }
+      ]
+    }
+  },
+  {
+    "dir": "synthetic-evidence/1697cb92-71b4-4aa7-8d9f-f95f4cec7162",
+    "digest": "6d92c4ff5d2f1f54ea891fd153300766454e1b352b71b5e5e3d91f485adebf35",
+    "plannedLineBytes": 8388608,
+    "status": "OK",
+    "events": 12,
+    "files": {
+      "raw-stdout.bin": {
+        "size": 8388609,
+        "sha256": "09989b809a9980434b2a6c0ffcd0d64c926cf9950660d1de50e5c173b891c889"
+      },
+      "raw-stderr.bin": {
+        "size": 124,
+        "sha256": "40fa9dc5b74f87b6a7a4b511da863cdc5c2761fde173eede17e1cf6b5a9472e5"
+      },
+      "normalized-events.jsonl": {
+        "size": 8393522,
+        "sha256": "350f26d9b4bd11e237f9b9420ff9fe4e2955226bde327e4e252db80fe76cd288"
+      },
+      "report.md": {
+        "size": 835,
+        "sha256": "0a1b673736db1128b107c16e325bc5e17ad85d3d3536023aaa634acb9d09fa9e"
+      }
+    },
+    "transport": {
+      "plannedBytes": 8388609,
+      "submittedBytes": 8388609,
+      "callbackBytes": 8388609,
+      "observedStdoutBytes": 8388609,
+      "observedStderrBytes": 124,
+      "frames": [
+        {
+          "type": "integration",
+          "seq": 2,
+          "generation": 1,
+          "connection": "conn-b9082913-842e-42ff-b609-9d32f7bd4eb7",
+          "instance": "proc-90477ae5-bfac-4cff-9001-ca4a684b146b",
+          "kind": "frame",
+          "status": "ACCEPTED_SUBSET",
+          "id": 1,
+          "isError": false,
+          "response": true,
+          "responseLineBytes": 8388608,
+          "responseFrameBytes": 8388609,
+          "responseFrameSha256": "09989b809a9980434b2a6c0ffcd0d64c926cf9950660d1de50e5c173b891c889",
+          "includesLF": true,
+          "expectedId": 1
+        }
+      ]
+    }
+  },
+  {
+    "dir": "synthetic-evidence/9bdf1cdd-0286-4f28-9d6a-05fd45e33d81",
+    "digest": "dd95df380987bd34d0c1a524f9344c053569400868e13cec393e2d758c9df85f",
+    "plannedLineBytes": 8388609,
+    "status": "INCONCLUSIVE",
+    "events": 9,
+    "files": {
+      "raw-stdout.bin": {
+        "size": 8388610,
+        "sha256": "6c9c4c6d488efd4e934d04a6dd3be1b7a85d8b55552c2e2a88f77aeea115ca88"
+      },
+      "raw-stderr.bin": {
+        "size": 124,
+        "sha256": "1234bf89f8aa7a36062feb7e3e66a3c4a48472b449a2631fc7cc90549cb7b4b2"
+      },
+      "normalized-events.jsonl": {
+        "size": 3880,
+        "sha256": "0dc784c41e8ca5c20263f78a58ef506c3b497c4ba363dff7aa58ae8cb63d185a"
+      },
+      "report.md": {
+        "size": 707,
+        "sha256": "a09edc75375e42a00ae33e96f35fa88803f70705ba07de1a0ceed42b353e64fa"
+      }
+    },
+    "transport": {
+      "plannedBytes": 8388610,
+      "submittedBytes": 8388610,
+      "callbackBytes": 8388610,
+      "observedStdoutBytes": 8388610,
+      "observedStderrBytes": 124,
+      "frames": [
+        {
+          "type": "integration",
+          "seq": 2,
+          "generation": 1,
+          "connection": "conn-16dc0c62-b83e-41ad-98d4-e5a393b4a35e",
+          "instance": "proc-55c451f7-b52a-4afb-88c0-1924227a98ab",
+          "kind": "limit",
+          "id": 1,
+          "responseLineBytes": 8388609,
+          "responseFrameBytes": 8388610,
+          "completeFrame": true,
+          "consumed": 0
+        }
+      ]
+    }
+  }
+]

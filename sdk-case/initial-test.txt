@@ -1,0 +1,296 @@
+SYNTHETIC whole 8388607 message frame 8388608
+SYNTHETIC split 8388607 message frame 8388608
+SYNTHETIC utf8 8388607 message frame 8388608
+SYNTHETIC whole 8388608 message frame 8388609
+SYNTHETIC split 8388608 message frame 8388609
+SYNTHETIC utf8 8388608 message frame 8388609
+SYNTHETIC whole 8388609 limit frame 8388610
+SYNTHETIC split 8388609 limit frame null
+SYNTHETIC utf8 8388609 limit frame 8388610
+✔ SYNTHETIC 8388607 whole (919.894789ms)
+✔ SYNTHETIC 8388607 split (614.421504ms)
+✔ SYNTHETIC 8388607 utf8 (491.44349ms)
+✔ SYNTHETIC 8388608 whole (657.76802ms)
+✔ SYNTHETIC 8388608 split (270.048792ms)
+✔ SYNTHETIC 8388608 utf8 (204.398559ms)
+✔ SYNTHETIC 8388609 whole (87.538916ms)
+✔ SYNTHETIC 8388609 split (81.543746ms)
+✔ SYNTHETIC 8388609 utf8 (86.493383ms)
+✔ CR counts, LF does not (513.317374ms)
+✔ single frame, adjacent frames, incomplete tail and exact consumption (0.703154ms)
+✔ local policy skips empty, invalid UTF-8 and malformed JSON without losing next frame (0.475333ms)
+✔ unterminated EOF decoded once, invalid EOF discarded (0.228163ms)
+✔ oversize clears pending, suppresses same-buffer tail and never pulls again (4.22154ms)
+✔ unending non-LF stream has bounded pending and finite pull count (6.913342ms)
+✔ invalid states and non-Buffer chunks explicitly rejected (0.824685ms)
+✔ empty fill is EOF and cannot pull a later frame (2.175823ms)
+✔ empty fill decodes pending once and removes one CR even without LF (1.251655ms)
+✔ CR split from LF counts before stripping, preserving suffix (0.420211ms)
+✔ read failure returns null without decoding or clearing pending (1.640685ms)
+✔ invalid final fragment returns null and clears pending (0.277385ms)
+✔ case batch and boundaries (5.785506ms)
+✔ closed schema, allowlists and injection (0.328051ms)
+✔ auditA invalid (119.734228ms)
+✔ auditB normal (234.88809ms)
+✔ auditC wrong (89.203674ms)
+✔ auditD duplicate (89.767174ms)
+✔ auditE orphan (86.136622ms)
+✔ auditF rpcError (90.694903ms)
+✔ auditG image (97.276292ms)
+✔ auditH readFailure (9.328651ms)
+✔ auditI spawnFailure (4.738717ms)
+✔ auditJ watchdog (1032.051768ms)
+✔ auditK imageWrong (110.609194ms)
+✔ auditL imageDuplicate (88.657788ms)
+✔ auditM notification (100.585288ms)
+✔ auditN exit (101.811311ms)
+✔ missing integration observations cannot restore OK (114.83975ms)
+✔ invalid plans rejected before spawning (2.132612ms)
+✔ success requires matching observed frame and process close (89.875709ms)
+✔ SYNTHETIC empty Buffer releases generator once: empty (1.351866ms)
+✔ SYNTHETIC empty Buffer releases generator once: valid pending (3.146964ms)
+✔ SYNTHETIC empty Buffer releases generator once: malformed pending (2.016279ms)
+✔ SYNTHETIC natural completion never calls return again (0.607008ms)
+✔ SYNTHETIC multi-frame stream releases only after final pending decode (1.267386ms)
+✔ RPC id reuse across generations is scoped (11.890393ms)
+✔ missing correlation fields prevent attribution (2.120858ms)
+✔ reject late, misattributed, duplicate and malformed events (7.048698ms)
+body 1048576 frame 1048650 sha256 1df5eb7c94eab48ff58d3ba83706a7d438d1948fd7038cc4825203882d5da318
+body 1048502 frame 1048576 sha256 27bfa2c735118378062d5cff3e5b4fa42916e97c59ccb0a63ee7d822fca5d005
+body 8388607 frame 8388681 sha256 909bdd0b60790a6295acdc86a2630d41aab9dd10feff846e47ce5f36878bbb35
+body 8388533 frame 8388607 sha256 be27a64ae23d057c2701e6affecae062b0c1e452081c7385d22526cd06593d58
+body 8388608 frame 8388682 sha256 c5c3af07493ebbf48e9be6f67b2d6c6a04eb3846e2b809dc9f6b8b81ad58110f
+body 8388534 frame 8388608 sha256 dbb4f6efbaf4e24011b2c639e77b4330c42ccc631bf51658390aec4a57848d70
+body 8388609 frame 8388683 sha256 c286d28c6f384dd6086ae5f99b543d8fdd9a51d0b304b2f117a243feb7cefbe5
+body 8388535 frame 8388609 sha256 c54841c707a7c76e91f806fe05ed4929ea7f8dfb287e13416ebe94fc12d586de
+body 9437184 frame 9437258 sha256 a5faaaf7465f061ef9befa1b3a09b172480c2cd7197400bc8c4a82b091830c05
+body 9437110 frame 9437184 sha256 0c636842d9034566285d579f7dacacf54fce6b57bcb5c2ffc741c7d25f771a20
+✔ body boundary 1048576 (35.662466ms)
+✔ frame boundary 1048576 (32.464098ms)
+✔ body boundary 8388607 (228.379924ms)
+✔ frame boundary 8388607 (234.638712ms)
+✔ body boundary 8388608 (167.32662ms)
+✔ frame boundary 8388608 (228.344029ms)
+✔ body boundary 8388609 (147.353356ms)
+✔ frame boundary 8388609 (155.497432ms)
+✔ body boundary 9437184 (154.484137ms)
+✔ frame boundary 9437184 (190.766357ms)
+✔ UTF-8, escapes, LF and string RPC id (0.869136ms)
+✔ replay identity generated locally and duplicate nonce rejected despite different trace (272.353804ms)
+✔ changing nonce, runId and timestamps does not establish independence (1156.721009ms)
+✔ generation without open or close cannot establish recovery (3.438608ms)
+✔ unknown, absent and business error sources (2.438409ms)
+✔ collector claims unsupported and mixed sources rejected (1.997751ms)
+✔ report suppresses payloads, identifiers, paths and invalid raw fields while preserving links (3.690566ms)
+✔ batch checks hashes and distinguishes completeness from trusted provenance (327.580865ms)
+✔ process exit cannot replace a connection close (0.560823ms)
+✔ tool failure cannot establish transport recovery (8.343225ms)
+✔ UTF-8 bytes and returned content must match (2.510042ms)
+✔ generation claims cannot substitute for registered instance (3.660802ms)
+✔ early final, tool substitution and unplanned calls (1.972968ms)
+✔ duplicate IDs and renamed replays fail batch completeness (10.618023ms)
+✔ only pending matching call at deadline can time out (1.332448ms)
+✔ orphan, duplicate and post-completion timeout rejected (1.670909ms)
+✔ unused registry entry contradicts completed trace (2.08151ms)
+A OK 所有调用及输出提交均成功 [ 105 ]
+✔ SYNTHETIC child A (135.996449ms)
+B OK 所有调用及输出提交均成功 [ 8388607 ]
+✔ SYNTHETIC child B (707.991684ms)
+C OK 所有调用及输出提交均成功 [ 8388608 ]
+✔ SYNTHETIC child C (646.057303ms)
+D INCONCLUSIVE LINE_LIMIT []
+✔ SYNTHETIC child D (259.686844ms)
+E OK 所有调用及输出提交均成功 [ 512073 ]
+✔ SYNTHETIC child E (156.218082ms)
+F OK 所有调用及输出提交均成功 [ 105 ]
+✔ SYNTHETIC child F (149.133554ms)
+G INCONCLUSIVE 普通工具错误，不能据此判定传输恢复 [ 120 ]
+✔ SYNTHETIC child G (91.104278ms)
+H INCONCLUSIVE PROCESS_FAILURE []
+✔ SYNTHETIC child H (88.111171ms)
+I TIMEOUT 超时调用 call-2f9a8f6c-a511-4c1a-b88d-9f50aa9e47f2 []
+✔ SYNTHETIC child I (513.005488ms)
+J INVALID unmatched response [ 107 ]
+✔ SYNTHETIC child J (103.072062ms)
+K INVALID duplicate response [ 105, 105 ]
+✔ SYNTHETIC child K (84.330568ms)
+L INVALID orphan response [ 81 ]
+✔ SYNTHETIC child L (82.066011ms)
+M OK 所有调用及输出提交均成功 [ 105, 105, 105 ]
+✔ SYNTHETIC child M (107.241864ms)
+N INVALID PROTOCOL_INVALID [ 17, 105 ]
+✔ SYNTHETIC child N (111.209459ms)
+✔ registry isolates process, connection, id type and method (1.1259ms)
+✔ async EOF, escaped duplicate key and continued reading (0.789022ms)
+✔ async read error propagates (1.490832ms)
+✔ annotations, known non-text shapes and unknown extensions (0.294771ms)
+✔ 24 distinct CLI trials match sealed logs, matrix, versions and observed feature flags (2252.295077ms)
+✔ tampered raw capture is rejected (17.412497ms)
+✔ successful exit alone cannot prove a follow-up (190.177635ms)
+✔ altered call ID breaks the association (79.207906ms)
+✔ timeouts are separate from tool completion (59.953683ms)
+✔ IO_ERROR cannot mask invalid event (31.207402ms)
+✔ SPAWN_ERROR cannot mask invalid event (3.848384ms)
+✔ UNSUPPORTED_MESSAGE cannot mask invalid event (110.909909ms)
+✔ WATCHDOG_TIMEOUT cannot mask invalid event (1014.201309ms)
+✔ IO_ERROR with valid incomplete events remains inconclusive (9.180633ms)
+✔ watchdog with valid events remains timeout (1029.139351ms)
+✔ protocol invalid dominates additional faults (102.166718ms)
+✔ incomplete evidence cannot hide schema errors or produce OK (82.582619ms)
+▶ SYNTHETIC capture and offline tamper verification
+  ✔ tampered raw-stdout.bin (6.957676ms)
+  ✔ tampered raw-stderr.bin (1.718882ms)
+  ✔ tampered report.md (7.154814ms)
+  ✔ tampered manifest.json (1.500779ms)
+  ✔ tampered manifest.sha256 (2.193402ms)
+  ✔ missing raw file (0.692028ms)
+  ✔ chain rejects edit even with refreshed file and manifest digests (4.184549ms)
+  ✔ chain rejects remove even with refreshed file and manifest digests (3.210009ms)
+  ✔ chain rejects reorder even with refreshed file and manifest digests (2.939449ms)
+✔ SYNTHETIC capture and offline tamper verification (190.167182ms)
+✔ isolated cleanup normal (96.569778ms)
+✔ isolated cleanup spawnFailure (6.853201ms)
+✔ isolated cleanup readFailure (25.880756ms)
+✔ isolated cleanup stdinFailure (11.500786ms)
+✔ isolated cleanup stderrFailure (131.059405ms)
+✔ isolated cleanup timeout (527.761567ms)
+✔ isolated cleanup watchdog (1012.290455ms)
+✔ reconnect and instance namespaces isolate identical ids (0.557325ms)
+✔ loopback response and port release (25.777561ms)
+✔ confirmed cross-generation and cross-process evidence overrides IO failure (88.324888ms)
+✔ missing integrated process exit never reports success (93.596533ms)
+✔ concurrent runs use independent session directories and config (107.16206ms)
+✔ synthetic evidence and invalid run index (9.445331ms)
+✔ missing runs are not silently accepted (0.264255ms)
+payload 8388534 line 8388607 frame 8388608 exceeds false
+payload 8388535 line 8388608 frame 8388609 exceeds false
+payload 8388536 line 8388609 frame 8388610 exceeds true
+✔ serialized LF-free line 8388607 (135.823711ms)
+✔ serialized LF-free line 8388608 (156.634518ms)
+✔ serialized LF-free line 8388609 (124.240664ms)
+✔ escaped LF in Unicode body is not a delimiter (0.482894ms)
+✔ custom limits and invalid counts (0.699565ms)
+✔ two closed labels without lifecycle close cannot prove CLOSED_CHAIN (3.534129ms)
+✔ closed label then success cannot prove same-instance recovery (0.818869ms)
+✔ explicitly closed instance cannot return success (0.454783ms)
+✔ later teardown cannot retroactively prove CLOSED_CHAIN (0.475719ms)
+✔ upstream fixture and SDK archive pins (16.917705ms)
+✔ offline replay uses recorded runtime even if verifier version differs (10.595362ms)
+✔ SDK captured evidence sdk-1 (6.780057ms)
+✔ SDK captured evidence sdk-2 (85.173346ms)
+✔ SDK captured evidence sdk-3 (9.124724ms)
+✔ SDK captured evidence sdk-4 (72.075093ms)
+✖ SDK captured evidence sdk-5 (84.798616ms)
+✖ SDK captured evidence sdk-6 (71.375434ms)
+✔ SDK captured evidence sdk-7 (71.321408ms)
+✔ SDK captured evidence sdk-8 (77.846434ms)
+✔ SDK captured evidence sdk-9 (54.657731ms)
+✔ SDK captured evidence sdk-10 (146.277028ms)
+✔ SDK captured evidence sdk-11 (65.167284ms)
+✔ SDK captured evidence sdk-12 (56.538151ms)
+✔ SDK captured evidence extra-1 (114.951514ms)
+✔ SDK captured evidence extra-2 (63.833114ms)
+✔ missing tool output or frame corruption cannot support the claim (92.636796ms)
+✔ invalid arbitrary (2.528446ms)
+✔ invalid missingVersion (0.154524ms)
+✔ invalid version (0.158267ms)
+✔ invalid missingId (0.654867ms)
+✔ invalid booleanId (0.104926ms)
+✔ invalid nullId (0.07979ms)
+✔ invalid fractional (0.067568ms)
+✔ invalid conflict (0.910691ms)
+✔ invalid missingContent (0.188549ms)
+✔ invalid badContent (0.313241ms)
+✔ invalid badText (0.292365ms)
+✔ invalid missingText (0.148349ms)
+✔ invalid badFlag (0.045577ms)
+✔ invalid badMeta (0.092279ms)
+✔ invalid badError (0.040562ms)
+✔ invalid methodConflict (0.32044ms)
+✔ outside request (0.170824ms)
+✔ outside notification (0.048347ms)
+✔ outside list (0.046998ms)
+✔ outside error (0.025391ms)
+✔ outside image (0.301768ms)
+✔ known tools/call requires content, uncorrelated empty result ambiguous (0.144991ms)
+✔ empty content permitted by subset (0.757758ms)
+✔ multiple Unicode texts, optional fields and business error (0.17186ms)
+✔ malformed, arbitrary, notification, CRLF and EOF preserve original bytes (3.55781ms)
+✔ SYNTHETIC tool line 8388607 (261.806304ms)
+✔ SYNTHETIC tool line 8388608 (192.093084ms)
+✔ SYNTHETIC tool line 8388609 (175.520167ms)
+✔ OK 0 (8.926607ms)
+✔ LIMIT_HANDLED 1 (1.023281ms)
+✔ RECOVERED 2 (0.874863ms)
+✔ RECOVERED 3 (1.547287ms)
+✔ CLOSED_CHAIN 4 (0.972098ms)
+✔ TIMEOUT 5 (0.579321ms)
+✔ INCOMPLETE 6 (2.018883ms)
+✔ INCOMPLETE 7 (0.734948ms)
+✔ INCONCLUSIVE 8 (0.806631ms)
+✔ INCONCLUSIVE 9 (4.49523ms)
+✔ INVALID 10 (3.39304ms)
+✔ INCONCLUSIVE 11 (1.088992ms)
+✔ INCONCLUSIVE 12 (2.290394ms)
+✔ INCONCLUSIVE 13 (1.618938ms)
+✔ INCONCLUSIVE 14 (2.385776ms)
+✔ INVALID 15 (0.481073ms)
+✔ INVALID 16 (1.321938ms)
+✔ INVALID 17 (0.25842ms)
+✔ INVALID 18 (1.698619ms)
+✔ INVALID 19 (0.276018ms)
+✔ limit followed by failure alone is insufficient (0.232852ms)
+✔ duplicate RPC id on same instance (0.187481ms)
+✔ one successful call suffices with completed exchange (0.879106ms)
+ℹ tests 207
+ℹ suites 0
+ℹ pass 205
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25505.813802
+
+✖ failing tests:
+
+test at tests/sdk-case.test.js:31:3
+✖ SDK captured evidence sdk-5 (84.798616ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(result.events.some(x=>x.event==='stdin-end'))
+  
+      at TestContext.<anonymous> (file:///workspace/agentrepro-phase1/tests/sdk-case.test.js:40:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/sdk-case.test.js:31:3
+✖ SDK captured evidence sdk-6 (71.375434ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(result.events.some(x=>x.event==='stdin-end'))
+  
+      at TestContext.<anonymous> (file:///workspace/agentrepro-phase1/tests/sdk-case.test.js:40:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

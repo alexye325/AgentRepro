@@ -1,0 +1,10 @@
+{
+  "name": "agentrepro",
+  "version": "0.1.0-alpha",
+  "description": "Reproduce and review Codex MCP stdio failures with a scripted local model",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {"test": "node --test"}
+}

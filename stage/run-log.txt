@@ -1,0 +1,24 @@
+plan-2 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 a9965b9cdc62f501cf2c62533c9bd1a896c114312c7b6fe5d7f2bf740dcc00f0
+plan-3 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 88e159e31eb2896c1daa452ee0c180e54b5a41ebb00d8face4cfdffce3ee5af4
+plan-1 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 ae205a7dbf67ebd9e1787bdd91f51f143b24bb6511f7b857ee8c7d6c04e60abb
+plan-4 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 3e59e1cce1a4d11b0a470edbe930654e9aea18b5616d33cc2ddf549640b30a2d
+plan-5 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 7dad974c6410ecca546eda86573c1bc9c2913c71c7007db8b41c9abf7ef3a8f3
+plan-6 0.172.0 mcp_connection_sharing                   under development  false 0 4 1050349 fa31194ac2352016bd6b18b5540759b6a51ee74a30bdcae93ca2c465313bcca9
+plan-7 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 765ce7f6046b2d1eaaaf2de8016896191a1f252c2369ad8e8a53e12ef4bede06
+plan-8 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 4faac8dcb6a39906fbbcecf43489d9b9cb47438f7e2730f80e339026082b4d20
+plan-9 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 f1231393c24da26ef650e13714987de884a631d6fde3cf262c269e8765de020c
+plan-10 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 01ebd446699da8967700b554e0af2aa2af1b4c4ed9cace922bebfe01873afe75
+plan-11 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 3ac38cf35292292a04830706a9a4b05cb7aef965ea44bce4ab9caff73840d193
+plan-12 0.173.0 mcp_connection_sharing                   stable             true 0 4 1050349 85266b5c6c85c1778640d035451f9dda3940744e0797f7c01a8f03c0f6cc7f70
+plan-14 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 9e70003dd6337b1466ea348866c3a627a43d18d1d551d6a88c42e33159e4f8b7
+plan-13 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 955c9b069c45ee9ce5d7efc4da78a5412d901c540db394ebcc550421f5cf5eac
+plan-15 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 85737934381505ac2937910f5877756fb0c53084d30cbf119cfa1314389d9660
+plan-16 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 90dbc4b7c5ccd83889025840c31631557fd36d516b21c8593ed5aeade7f753a8
+plan-17 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 8802a58d6f9dcfc755359b52f3c07fa0ca8cd4625106d8a2319f9d5edf2fee20
+plan-18 0.174.0 mcp_connection_sharing                   stable             true 0 4 1050349 1748c4ed233e971599237222d1608b2ace27f9fe24ba2a81fd4b6bbd29f1e372
+plan-19 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 c1fb1a325fd7fdd0e21cdc8234c6eff8bcfd03dc375722218d931f4f8a91a8fe
+plan-20 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 d95123ee318da1412f11c158577c9b24c2bbb5d63946a6083f2641343ddc613e
+plan-21 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 050246398defcc335e10c7eda09d83e47ed6b8a7d42e7664cc4e627a40cf203a
+plan-22 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 5869afe57ab96dba483107765aec86b98cbaf2dda6aa7c469dd3a833e00b60c1
+plan-23 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 1ce2527184cea2749842e7c6fd247438e238c3c85f454450deae0e2f38aefd0a
+plan-24 0.174.0 mcp_connection_sharing                   stable             false 0 4 1050349 5fe8fe16fcaa666a44837783ed3aeeddb5eb25a9bb770098691953513c66c568

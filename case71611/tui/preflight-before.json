@@ -1,0 +1,25 @@
+{
+  "probe": {
+    "actual": "codex-cli 0.180.0",
+    "flags": [
+      "--disable",
+      "daemon_auto_start",
+      "--no-alt-screen"
+    ],
+    "default": "daemon_auto_start                        stable             true",
+    "disabled": "daemon_auto_start                        stable             false"
+  },
+  "inputs": {
+    "targets/0.180.0/cli.tgz": "VERIFIED",
+    "targets/0.180.0/codex": "VERIFIED",
+    "/usr/bin/tmux": "ENOENT",
+    "/usr/local/bin/tmux": "ENOENT",
+    "targets/tmux/usr/bin/tmux": "ENOENT",
+    "case71611/tui/original/issue.md": "ENOENT",
+    "case71611/tui/original/fake_mcp.py": "ENOENT",
+    "case71611/tui/original/npmwrap.sh": "ENOENT",
+    "case71611/tui/original/config.toml": "ENOENT"
+  },
+  "status": "BLOCKED",
+  "reason": "Original scenario not reviewed or run. Do not substitute exec."
+}

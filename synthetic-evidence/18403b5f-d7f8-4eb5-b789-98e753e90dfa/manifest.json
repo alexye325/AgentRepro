@@ -1,0 +1,118 @@
+{
+  "source": "SYNTHETIC",
+  "executionNonce": "18403b5f-d7f8-4eb5-b789-98e753e90dfa",
+  "spec": {
+    "integration": true,
+    "schema": 3,
+    "id": "probe-timeout",
+    "version": "synthetic-v1",
+    "fixture": "echo",
+    "steps": [
+      "echo"
+    ],
+    "requestPayloadBytes": 1,
+    "responsePayloadBytes": 32,
+    "repeat": 1,
+    "timeoutMs": 500
+  },
+  "header": {
+    "source": "SYNTHETIC",
+    "caseId": "probe-timeout",
+    "version": "synthetic-v1",
+    "runId": "run-89228bb3-b21e-497d-b996-d1580865f90a",
+    "instances": [
+      {
+        "generation": 1,
+        "connection": "conn-0a327108-d9c8-40d1-9c15-2bf6904acf35",
+        "instance": "proc-cdddab24-073e-40b7-9f06-2eff49159d6b",
+        "openedFor": "call-924f4102-5e02-4e84-8a60-399b15c01867"
+      }
+    ]
+  },
+  "process": {
+    "cwd": "/tmp/agentrepro-GFvStQ",
+    "started": "2026-12-31T10:14:39.269Z",
+    "kills": [
+      {
+        "reason": "deadline",
+        "time": "2026-12-31T10:14:39.778Z",
+        "signal": "SIGKILL",
+        "sent": true
+      },
+      {
+        "reason": "cleanup",
+        "time": "2026-12-31T10:14:39.781Z",
+        "signal": "SIGKILL",
+        "sent": true
+      }
+    ],
+    "meter": [
+      {
+        "envKeys": [],
+        "cwd": "/tmp/agentrepro-GFvStQ"
+      }
+    ],
+    "argv": [
+      "<local-server>",
+      "timeout",
+      "meter"
+    ],
+    "generation": 1,
+    "connection": "conn-0a327108-d9c8-40d1-9c15-2bf6904acf35",
+    "instance": "proc-cdddab24-073e-40b7-9f06-2eff49159d6b",
+    "pid": 4095,
+    "ended": "2026-12-31T10:14:39.782Z",
+    "cleaned": true,
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "executableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "exit": {
+      "code": null,
+      "signal": "SIGKILL"
+    },
+    "deadlines": [
+      {
+        "type": "timeout",
+        "generation": 1,
+        "connection": "conn-0a327108-d9c8-40d1-9c15-2bf6904acf35",
+        "instance": "proc-cdddab24-073e-40b7-9f06-2eff49159d6b",
+        "id": 1,
+        "call_id": "call-924f4102-5e02-4e84-8a60-399b15c01867",
+        "runId": "run-89228bb3-b21e-497d-b996-d1580865f90a",
+        "atMs": 1140
+      }
+    ]
+  },
+  "transport": {
+    "plannedBytes": null,
+    "submittedBytes": null,
+    "callbackBytes": null,
+    "observedStdoutBytes": 0,
+    "observedStderrBytes": 16,
+    "frames": []
+  },
+  "files": {
+    "raw-stdout.bin": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "raw-stderr.bin": {
+      "size": 16,
+      "sha256": "e55d91974b0b1e857472bcd94317957c50d43416dc70c3dcda81762800cb110b"
+    },
+    "normalized-events.jsonl": {
+      "size": 3041,
+      "sha256": "2ebc48e27e8b41da624a1e16cfd5251b55d5e830ff73be095426a3b597fef897"
+    },
+    "report.md": {
+      "size": 578,
+      "sha256": "a6eaa70314d97a0d02344fa899f106fee147733d7264fa9f294e450489f0d59c"
+    }
+  },
+  "eventCount": 7,
+  "chainHead": "94c2e50dda15f2c07e50026b67467405e9d0e39e882a45fad42c7cd4362a8732",
+  "status": "TIMEOUT",
+  "reason": "超时调用 call-924f4102-5e02-4e84-8a60-399b15c01867"
+}

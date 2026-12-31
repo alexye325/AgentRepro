@@ -1,0 +1,124 @@
+{
+  "source": "SYNTHETIC",
+  "executionNonce": "9bdf1cdd-0286-4f28-9d6a-05fd45e33d81",
+  "spec": {
+    "integration": true,
+    "schema": 3,
+    "id": "line-8388609",
+    "version": "synthetic-v1",
+    "fixture": "echo",
+    "steps": [
+      "echo"
+    ],
+    "requestPayloadBytes": 1,
+    "responsePayloadBytes": 8388536,
+    "repeat": 1,
+    "timeoutMs": 10000
+  },
+  "header": {
+    "source": "SYNTHETIC",
+    "caseId": "line-8388609",
+    "version": "synthetic-v1",
+    "runId": "run-0869fdcd-629c-409e-9299-4c49f53d4baa",
+    "instances": [
+      {
+        "generation": 1,
+        "connection": "conn-16dc0c62-b83e-41ad-98d4-e5a393b4a35e",
+        "instance": "proc-55c451f7-b52a-4afb-88c0-1924227a98ab",
+        "openedFor": "call-b8cd56db-2eda-41bf-9755-cf01f11f028e"
+      }
+    ]
+  },
+  "process": {
+    "cwd": "/tmp/agentrepro-nTLE6o",
+    "started": "2026-12-31T10:14:54.892Z",
+    "kills": [
+      {
+        "reason": "cleanup",
+        "time": "2026-12-31T10:14:55.149Z",
+        "signal": "SIGKILL",
+        "sent": true
+      }
+    ],
+    "meter": [
+      {
+        "envKeys": [],
+        "cwd": "/tmp/agentrepro-nTLE6o"
+      },
+      {
+        "planned": 8388610
+      },
+      {
+        "submitted": 8388610
+      },
+      {
+        "completed": 8388610
+      }
+    ],
+    "argv": [
+      "<local-server>",
+      "normal",
+      "meter"
+    ],
+    "generation": 1,
+    "connection": "conn-16dc0c62-b83e-41ad-98d4-e5a393b4a35e",
+    "instance": "proc-55c451f7-b52a-4afb-88c0-1924227a98ab",
+    "pid": 4145,
+    "ended": "2026-12-31T10:14:55.155Z",
+    "cleaned": true,
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "executableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "exit": {
+      "code": null,
+      "signal": "SIGKILL"
+    },
+    "deadlines": []
+  },
+  "transport": {
+    "plannedBytes": 8388610,
+    "submittedBytes": 8388610,
+    "callbackBytes": 8388610,
+    "observedStdoutBytes": 8388610,
+    "observedStderrBytes": 124,
+    "frames": [
+      {
+        "type": "integration",
+        "seq": 2,
+        "generation": 1,
+        "connection": "conn-16dc0c62-b83e-41ad-98d4-e5a393b4a35e",
+        "instance": "proc-55c451f7-b52a-4afb-88c0-1924227a98ab",
+        "kind": "limit",
+        "id": 1,
+        "responseLineBytes": 8388609,
+        "responseFrameBytes": 8388610,
+        "completeFrame": true,
+        "consumed": 0
+      }
+    ]
+  },
+  "files": {
+    "raw-stdout.bin": {
+      "size": 8388610,
+      "sha256": "6c9c4c6d488efd4e934d04a6dd3be1b7a85d8b55552c2e2a88f77aeea115ca88"
+    },
+    "raw-stderr.bin": {
+      "size": 124,
+      "sha256": "1234bf89f8aa7a36062feb7e3e66a3c4a48472b449a2631fc7cc90549cb7b4b2"
+    },
+    "normalized-events.jsonl": {
+      "size": 3880,
+      "sha256": "0dc784c41e8ca5c20263f78a58ef506c3b497c4ba363dff7aa58ae8cb63d185a"
+    },
+    "report.md": {
+      "size": 707,
+      "sha256": "a09edc75375e42a00ae33e96f35fa88803f70705ba07de1a0ceed42b353e64fa"
+    }
+  },
+  "eventCount": 9,
+  "chainHead": "f5be7a8e757c3e0f8020ded29e297d8fac26acb845730fd597f1d7c509e0243d",
+  "status": "INCONCLUSIVE",
+  "reason": "LINE_LIMIT"
+}

@@ -1,0 +1,389 @@
+{
+  "version": "0.174.0",
+  "rows": [
+    {
+      "id": "SIGTERM-1",
+      "version": "0.174.0",
+      "uuid": "3395cc92-b689-4429-8640-a47a4abd3f10",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[40767]",
+        "pipe:[40768]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 46,
+        "server": 57,
+        "time": 1798722219752
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          102,
+          null,
+          null
+        ],
+        [
+          1004,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "da4f52236f0751dcd314c1f13cb2b0a439e3411d73f36c2afdc486d43932c239"
+    },
+    {
+      "id": "SIGTERM-2",
+      "version": "0.174.0",
+      "uuid": "89bdb4d7-5cdb-4c2d-bca7-623a892f53e4",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[40820]",
+        "pipe:[40821]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 51,
+        "server": 62,
+        "time": 1798722228778
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          104,
+          null,
+          null
+        ],
+        [
+          1005,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "4fa22286ad21c84f71455d5625a4aabd351969bce9888c9a2d6145e45e51b90e"
+    },
+    {
+      "id": "SIGTERM-3",
+      "version": "0.174.0",
+      "uuid": "ddd2ba60-58ea-45a4-9518-fa5947d7b0d4",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[43039]",
+        "pipe:[43040]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 49,
+        "server": 60,
+        "time": 1798722238023
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          103,
+          null,
+          null
+        ],
+        [
+          1007,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "34663707c30ae2019cc44f49f919a1c3a90ca49a5b6d1a197ee941fb44ae7be4"
+    },
+    {
+      "id": "SIGKILL-1",
+      "version": "0.174.0",
+      "uuid": "02253928-117c-4f72-8019-1169cde60ce5",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[42852]",
+        "pipe:[42853]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 51,
+        "server": 61,
+        "time": 1798722247156
+      },
+      "cleanup": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          136,
+          null,
+          null
+        ],
+        [
+          1037,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "73a04801ebad4a27d2e0d331ca083a8b26e28443180db239aee32dd8af4563ef"
+    },
+    {
+      "id": "SIGKILL-2",
+      "version": "0.174.0",
+      "uuid": "0d96ddfc-802a-4ca4-80bc-4b36253e6117",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[42900]",
+        "pipe:[42901]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 44,
+        "server": 55,
+        "time": 1798722256381
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          102,
+          null,
+          null
+        ],
+        [
+          1008,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "bbe3d79f0c23f94a10a2242a6bdcd8d8ed923e3d2b8f31080139a2ad0da48847"
+    },
+    {
+      "id": "SIGKILL-3",
+      "version": "0.174.0",
+      "uuid": "089ab3a3-158f-4a2b-aca6-4ab08a06740c",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[43245]",
+        "pipe:[43246]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 44,
+        "server": 55,
+        "time": 1798722265444
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          103,
+          null,
+          null
+        ],
+        [
+          1005,
+          null,
+          null
+        ]
+      ],
+      "zombie": true,
+      "orphan": true,
+      "gone": true,
+      "closed": true,
+      "status": "CHAIN_OBSERVED",
+      "sha256": "97c7df75766216e69763b518c7b423ec1cf368dd089d11a3bc743de397eefbdc"
+    },
+    {
+      "id": "normal-1",
+      "version": "0.174.0",
+      "uuid": "d36eb800-f971-42ee-aa1f-f1e8661d87da",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "Tokyo: 21C"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[44231]",
+        "pipe:[44232]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 50,
+        "server": 61,
+        "time": 1798722274345
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          102,
+          null,
+          null
+        ],
+        [
+          1004,
+          null,
+          null
+        ]
+      ],
+      "status": "NORMAL_CLEAN",
+      "sha256": "ddc681525cdf1097645b20acd19b35d1607d06f19c29979173e5688a63a40991"
+    },
+    {
+      "id": "normal-2",
+      "version": "0.174.0",
+      "uuid": "f006c0ae-6c93-448f-8c51-a5619982a32f",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "Tokyo: 21C"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[44301]",
+        "pipe:[44302]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 50,
+        "server": 61,
+        "time": 1798722284104
+      },
+      "cleanup": [
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          102,
+          null,
+          null
+        ],
+        [
+          1004,
+          null,
+          null
+        ]
+      ],
+      "status": "NORMAL_CLEAN",
+      "sha256": "cde4f5e7a7d17f875cc38250b7c6a6117050981242f8105ee8cd482eb1ec7aaa"
+    },
+    {
+      "id": "normal-3",
+      "version": "0.174.0",
+      "uuid": "73d48975-f25a-4bb7-b737-ac63047bbf3a",
+      "outputs": [
+        "Oslo: 21C",
+        "Paris: 21C",
+        "Tokyo: 21C"
+      ],
+      "clean": true,
+      "pipes": [
+        "pipe:[45202]",
+        "pipe:[45203]"
+      ],
+      "tree": {
+        "cli": 15,
+        "wrapper": 45,
+        "server": 56,
+        "time": 1798722293797
+      },
+      "cleanup": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          102,
+          null,
+          null
+        ],
+        [
+          1003,
+          null,
+          null
+        ]
+      ],
+      "status": "NORMAL_CLEAN",
+      "sha256": "49ffbbea40c792bb12ba70e756f27776ae558f80b296f89c099c84d5a24e54d0"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "source": "SYNTHETIC",
+  "executionNonce": "9174f5a8-9961-420b-8dc7-87b1b60b8589",
+  "spec": {
+    "integration": true,
+    "schema": 3,
+    "id": "line-8388607",
+    "version": "synthetic-v1",
+    "fixture": "echo",
+    "steps": [
+      "echo"
+    ],
+    "requestPayloadBytes": 1,
+    "responsePayloadBytes": 8388534,
+    "repeat": 1,
+    "timeoutMs": 10000
+  },
+  "header": {
+    "source": "SYNTHETIC",
+    "caseId": "line-8388607",
+    "version": "synthetic-v1",
+    "runId": "run-69309126-bd63-4e84-b918-5a5bdae39fff",
+    "instances": [
+      {
+        "generation": 1,
+        "connection": "conn-7c2d297b-8977-4515-8bf2-eaad0719bef1",
+        "instance": "proc-8a5aab3c-0fc9-44e4-b4a5-97026749a28e",
+        "openedFor": "call-57652587-ec35-4833-a671-c2a9d7e5c3f9"
+      }
+    ]
+  },
+  "process": {
+    "cwd": "/tmp/agentrepro-gjmzLQ",
+    "started": "2026-12-31T10:14:52.673Z",
+    "kills": [],
+    "meter": [
+      {
+        "envKeys": [],
+        "cwd": "/tmp/agentrepro-gjmzLQ"
+      },
+      {
+        "planned": 8388608
+      },
+      {
+        "submitted": 8388608
+      },
+      {
+        "completed": 8388608
+      }
+    ],
+    "argv": [
+      "<local-server>",
+      "normal",
+      "meter"
+    ],
+    "generation": 1,
+    "connection": "conn-7c2d297b-8977-4515-8bf2-eaad0719bef1",
+    "instance": "proc-8a5aab3c-0fc9-44e4-b4a5-97026749a28e",
+    "pid": 4131,
+    "ended": "2026-12-31T10:14:53.054Z",
+    "cleaned": true,
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "executableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "deadlines": []
+  },
+  "transport": {
+    "plannedBytes": 8388608,
+    "submittedBytes": 8388608,
+    "callbackBytes": 8388608,
+    "observedStdoutBytes": 8388608,
+    "observedStderrBytes": 124,
+    "frames": [
+      {
+        "type": "integration",
+        "seq": 2,
+        "generation": 1,
+        "connection": "conn-7c2d297b-8977-4515-8bf2-eaad0719bef1",
+        "instance": "proc-8a5aab3c-0fc9-44e4-b4a5-97026749a28e",
+        "kind": "frame",
+        "status": "ACCEPTED_SUBSET",
+        "id": 1,
+        "isError": false,
+        "response": true,
+        "responseLineBytes": 8388607,
+        "responseFrameBytes": 8388608,
+        "responseFrameSha256": "72f4c9888098516812d0e5c8c0ab84f084d331234247dc56db070b0bff4af5e5",
+        "includesLF": true,
+        "expectedId": 1
+      }
+    ]
+  },
+  "files": {
+    "raw-stdout.bin": {
+      "size": 8388608,
+      "sha256": "72f4c9888098516812d0e5c8c0ab84f084d331234247dc56db070b0bff4af5e5"
+    },
+    "raw-stderr.bin": {
+      "size": 124,
+      "sha256": "88ff58d6aeba02544c73978e86f863e007f7a9e93d868253f218b5859cd3804a"
+    },
+    "normalized-events.jsonl": {
+      "size": 8393520,
+      "sha256": "3dd834864033b46265ee87abb3346e7c4957500fbd54febd32115b4720a2fda6"
+    },
+    "report.md": {
+      "size": 835,
+      "sha256": "7de29e55150e1ef00c9cbfcb0604c0646f1c46d80797caf06572aa119c680582"
+    }
+  },
+  "eventCount": 12,
+  "chainHead": "7930f7a6ca671df93ad81e3f77555e8122527ee7244935e5ade91edaffa4ceb6",
+  "status": "OK",
+  "reason": "所有调用及输出提交均成功"
+}

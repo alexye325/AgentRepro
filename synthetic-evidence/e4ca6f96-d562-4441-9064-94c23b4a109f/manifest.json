@@ -1,0 +1,153 @@
+{
+  "source": "SYNTHETIC",
+  "executionNonce": "e4ca6f96-d562-4441-9064-94c23b4a109f",
+  "spec": {
+    "integration": true,
+    "schema": 3,
+    "id": "probe-invalid",
+    "version": "synthetic-v1",
+    "fixture": "echo",
+    "steps": [
+      "echo"
+    ],
+    "requestPayloadBytes": 1,
+    "responsePayloadBytes": 32,
+    "repeat": 1,
+    "timeoutMs": 5000
+  },
+  "header": {
+    "source": "SYNTHETIC",
+    "caseId": "probe-invalid",
+    "version": "synthetic-v1",
+    "runId": "run-92e3bae7-fcda-4dad-af82-149810818ac8",
+    "instances": [
+      {
+        "generation": 1,
+        "connection": "conn-93fe5a80-fdc4-4a45-81da-3f20fea24088",
+        "instance": "proc-277b0088-9e6e-487d-9cf7-0b4a0bfb0cbf",
+        "openedFor": "call-ef3ed79c-b44f-4163-b919-a4d1b15528e9"
+      }
+    ]
+  },
+  "process": {
+    "cwd": "/tmp/agentrepro-bEX3K0",
+    "started": "2026-12-31T10:14:39.141Z",
+    "kills": [
+      {
+        "reason": "cleanup",
+        "time": "2026-12-31T10:14:39.259Z",
+        "signal": "SIGKILL",
+        "sent": true
+      }
+    ],
+    "meter": [
+      {
+        "envKeys": [],
+        "cwd": "/tmp/agentrepro-bEX3K0"
+      },
+      {
+        "planned": 18
+      },
+      {
+        "submitted": 18
+      },
+      {
+        "completed": 18
+      },
+      {
+        "planned": 106
+      },
+      {
+        "submitted": 106
+      },
+      {
+        "completed": 106
+      }
+    ],
+    "argv": [
+      "<local-server>",
+      "invalid",
+      "meter"
+    ],
+    "generation": 1,
+    "connection": "conn-93fe5a80-fdc4-4a45-81da-3f20fea24088",
+    "instance": "proc-277b0088-9e6e-487d-9cf7-0b4a0bfb0cbf",
+    "pid": 4088,
+    "ended": "2026-12-31T10:14:39.260Z",
+    "cleaned": true,
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "executableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "deadlines": []
+  },
+  "transport": {
+    "plannedBytes": 124,
+    "submittedBytes": 124,
+    "callbackBytes": 124,
+    "observedStdoutBytes": 124,
+    "observedStderrBytes": 120,
+    "frames": [
+      {
+        "type": "integration",
+        "seq": 2,
+        "generation": 1,
+        "connection": "conn-93fe5a80-fdc4-4a45-81da-3f20fea24088",
+        "instance": "proc-277b0088-9e6e-487d-9cf7-0b4a0bfb0cbf",
+        "kind": "frame",
+        "status": "INVALID",
+        "reason": "envelope",
+        "response": false,
+        "responseLineBytes": 17,
+        "responseFrameBytes": 18,
+        "responseFrameSha256": "6a47c31b7b7c3b9a1dbc960669f4674ce088c8fc9d9a4f7e9fcc3f6a81f7b86c",
+        "includesLF": true,
+        "expectedId": 1
+      },
+      {
+        "type": "integration",
+        "seq": 4,
+        "generation": 1,
+        "connection": "conn-93fe5a80-fdc4-4a45-81da-3f20fea24088",
+        "instance": "proc-277b0088-9e6e-487d-9cf7-0b4a0bfb0cbf",
+        "kind": "frame",
+        "status": "ACCEPTED_SUBSET",
+        "id": 1,
+        "isError": false,
+        "response": true,
+        "responseLineBytes": 105,
+        "responseFrameBytes": 106,
+        "responseFrameSha256": "a14f17711eec2742eee495319fd349321a7b8bc93f7a880a2c059197b7fa10fc",
+        "includesLF": true,
+        "expectedId": 1
+      }
+    ]
+  },
+  "files": {
+    "raw-stdout.bin": {
+      "size": 124,
+      "sha256": "6d2f69045970b44a319afad95252cd094765b34c76790d1ee530b8eb89985e4a"
+    },
+    "raw-stderr.bin": {
+      "size": 120,
+      "sha256": "b550bbf682f372f9e56af5aac1372bb076ed5e540ab4a3e2d863a856b10c709f"
+    },
+    "normalized-events.jsonl": {
+      "size": 6168,
+      "sha256": "b044ad6b21a07f84177bd5fd65ff2f2ed30c28ba011ed05c3313dfd279d3c0ab"
+    },
+    "report.md": {
+      "size": 796,
+      "sha256": "cb7a1c7349e8055e02925a54aa6614e3896f1251dddc2d1c58c322f267c1a6c9"
+    }
+  },
+  "eventCount": 14,
+  "chainHead": "a3a4563b7ccc5651f1baa9281bd684bf51c38750b570e05f0105c113ea635ece",
+  "status": "INVALID",
+  "reason": "PROTOCOL_INVALID"
+}

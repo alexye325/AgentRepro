@@ -1,0 +1,266 @@
+{
+  "source": "SYNTHETIC",
+  "status": "BLOCKED",
+  "checks": {
+    "matrix": {
+      "status": "PASS",
+      "detail": {
+        "versions": [
+          "0.172.0",
+          "0.173.0",
+          "0.174.0"
+        ],
+        "planned": 24
+      }
+    },
+    "isolatedVersionDirectories": {
+      "status": "BLOCKED",
+      "detail": [
+        "targets/0.172.0",
+        "targets/0.173.0",
+        "targets/0.174.0"
+      ]
+    },
+    "targetDigestFormat": {
+      "status": "BLOCKED",
+      "detail": [
+        {
+          "version": "0.172.0",
+          "directory": "targets/0.172.0",
+          "sha256": null
+        },
+        {
+          "version": "0.173.0",
+          "directory": "targets/0.173.0",
+          "sha256": null
+        },
+        {
+          "version": "0.174.0",
+          "directory": "targets/0.174.0",
+          "sha256": null
+        }
+      ]
+    },
+    "runtime": {
+      "status": "PASS",
+      "detail": "v24.22.3"
+    },
+    "loopbackResponses": {
+      "status": "PASS",
+      "detail": {
+        "address": "127.0.0.1",
+        "port": 39709,
+        "released": true,
+        "responded": true
+      }
+    },
+    "networkIsolation": {
+      "status": "NOT VERIFIED",
+      "detail": "Only loopback bound locally. No enforced outbound isolation verified."
+    },
+    "integrity-normal": {
+      "status": "PASS",
+      "detail": {
+        "digest": "d60978eaa69579ad34d0e02a66755d4aaae3fee080bf5bb13727f5921776eee8",
+        "chainHead": "5593757702b2478458ce924c09b34fe805b9fd2a3fffb5da078e7fc5f91e4aac"
+      }
+    },
+    "workspace-normal": {
+      "status": "PASS",
+      "detail": "agentrepro-WsQ1ic"
+    },
+    "environment-normal": {
+      "status": "PASS",
+      "detail": []
+    },
+    "reaped-normal": {
+      "status": "PASS",
+      "detail": {
+        "code": 0,
+        "signal": null
+      }
+    },
+    "mcp": {
+      "status": "PASS",
+      "detail": {
+        "pid": 4081,
+        "instance": "proc-8aa5ebc6-ee1c-4c26-ae2e-0dc0e28511e7"
+      }
+    },
+    "rawCapture": {
+      "status": "PASS",
+      "detail": {
+        "plannedBytes": 106,
+        "submittedBytes": 106,
+        "callbackBytes": 106,
+        "observedStdoutBytes": 106,
+        "observedStderrBytes": 120,
+        "frames": [
+          {
+            "type": "integration",
+            "seq": 2,
+            "generation": 1,
+            "connection": "conn-a554aed3-c19a-45ac-b994-07173ebdc922",
+            "instance": "proc-8aa5ebc6-ee1c-4c26-ae2e-0dc0e28511e7",
+            "kind": "frame",
+            "status": "ACCEPTED_SUBSET",
+            "id": 1,
+            "isError": false,
+            "response": true,
+            "responseLineBytes": 105,
+            "responseFrameBytes": 106,
+            "responseFrameSha256": "a14f17711eec2742eee495319fd349321a7b8bc93f7a880a2c059197b7fa10fc",
+            "includesLF": true,
+            "expectedId": 1
+          }
+        ]
+      }
+    },
+    "syntheticReport": {
+      "status": "PASS",
+      "detail": "SYNTHETIC"
+    },
+    "expected-normal": {
+      "status": "PASS",
+      "detail": "OK"
+    },
+    "integrity-invalid": {
+      "status": "PASS",
+      "detail": {
+        "digest": "a4e99bbe4841f3184e532efcf6211703d3034dadb7893cc098b3e90416cdeac5",
+        "chainHead": "a3a4563b7ccc5651f1baa9281bd684bf51c38750b570e05f0105c113ea635ece"
+      }
+    },
+    "workspace-invalid": {
+      "status": "PASS",
+      "detail": "agentrepro-bEX3K0"
+    },
+    "environment-invalid": {
+      "status": "PASS",
+      "detail": []
+    },
+    "reaped-invalid": {
+      "status": "PASS",
+      "detail": {
+        "code": 0,
+        "signal": null
+      }
+    },
+    "expected-invalid": {
+      "status": "PASS",
+      "detail": "INVALID"
+    },
+    "integrity-timeout": {
+      "status": "PASS",
+      "detail": {
+        "digest": "0cb66c3c96ff10567b830c8c99cfbdcb1bd98a841cd511baf5ca18261607ab7e",
+        "chainHead": "94c2e50dda15f2c07e50026b67467405e9d0e39e882a45fad42c7cd4362a8732"
+      }
+    },
+    "workspace-timeout": {
+      "status": "PASS",
+      "detail": "agentrepro-GFvStQ"
+    },
+    "environment-timeout": {
+      "status": "PASS",
+      "detail": []
+    },
+    "reaped-timeout": {
+      "status": "PASS",
+      "detail": {
+        "code": null,
+        "signal": "SIGKILL"
+      }
+    },
+    "expected-timeout": {
+      "status": "PASS",
+      "detail": "TIMEOUT"
+    },
+    "separateRuns": {
+      "status": "PASS",
+      "detail": 3
+    },
+    "realReporting": {
+      "status": "BLOCKED",
+      "detail": "REAL pipeline not implemented; no REAL execution permitted"
+    },
+    "targetBinaryAndSharing": {
+      "status": "BLOCKED",
+      "detail": "Exact binaries, hashes and sharing switch behavior unverified"
+    }
+  },
+  "samples": [
+    {
+      "mode": "normal",
+      "dir": "synthetic-evidence/86b3ab6c-7f21-470a-abb6-7be5800c48c9",
+      "digest": "d60978eaa69579ad34d0e02a66755d4aaae3fee080bf5bb13727f5921776eee8",
+      "files": {
+        "raw-stdout.bin": {
+          "size": 106,
+          "sha256": "a14f17711eec2742eee495319fd349321a7b8bc93f7a880a2c059197b7fa10fc"
+        },
+        "raw-stderr.bin": {
+          "size": 120,
+          "sha256": "b550bbf682f372f9e56af5aac1372bb076ed5e540ab4a3e2d863a856b10c709f"
+        },
+        "normalized-events.jsonl": {
+          "size": 5010,
+          "sha256": "cacf28e0367f6c16adbed27646503680e3eca9e87737d5e478f924dc7cd27bff"
+        },
+        "report.md": {
+          "size": 827,
+          "sha256": "2c69a966fea45e78baa7782ac5782989bc60f14f42440711b56af7bd813d18f7"
+        }
+      },
+      "verdict": "OK"
+    },
+    {
+      "mode": "invalid",
+      "dir": "synthetic-evidence/e4ca6f96-d562-4441-9064-94c23b4a109f",
+      "digest": "a4e99bbe4841f3184e532efcf6211703d3034dadb7893cc098b3e90416cdeac5",
+      "files": {
+        "raw-stdout.bin": {
+          "size": 124,
+          "sha256": "6d2f69045970b44a319afad95252cd094765b34c76790d1ee530b8eb89985e4a"
+        },
+        "raw-stderr.bin": {
+          "size": 120,
+          "sha256": "b550bbf682f372f9e56af5aac1372bb076ed5e540ab4a3e2d863a856b10c709f"
+        },
+        "normalized-events.jsonl": {
+          "size": 6168,
+          "sha256": "b044ad6b21a07f84177bd5fd65ff2f2ed30c28ba011ed05c3313dfd279d3c0ab"
+        },
+        "report.md": {
+          "size": 796,
+          "sha256": "cb7a1c7349e8055e02925a54aa6614e3896f1251dddc2d1c58c322f267c1a6c9"
+        }
+      },
+      "verdict": "INVALID"
+    },
+    {
+      "mode": "timeout",
+      "dir": "synthetic-evidence/18403b5f-d7f8-4eb5-b789-98e753e90dfa",
+      "digest": "0cb66c3c96ff10567b830c8c99cfbdcb1bd98a841cd511baf5ca18261607ab7e",
+      "files": {
+        "raw-stdout.bin": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "raw-stderr.bin": {
+          "size": 16,
+          "sha256": "e55d91974b0b1e857472bcd94317957c50d43416dc70c3dcda81762800cb110b"
+        },
+        "normalized-events.jsonl": {
+          "size": 3041,
+          "sha256": "2ebc48e27e8b41da624a1e16cfd5251b55d5e830ff73be095426a3b597fef897"
+        },
+        "report.md": {
+          "size": 578,
+          "sha256": "a6eaa70314d97a0d02344fa899f106fee147733d7264fa9f294e450489f0d59c"
+        }
+      },
+      "verdict": "TIMEOUT"
+    }
+  ]
+}

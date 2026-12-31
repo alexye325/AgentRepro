@@ -1,0 +1,808 @@
+[
+  {
+    "id": "sdk-1",
+    "version": "0.172.0",
+    "sharing": "default",
+    "flag": "false",
+    "uuid": "8ed4fda7-040c-4b7c-af31-dacc7126182d",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "initialize",
+      "notifications/initialized",
+      "tools/list"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "a9ef10b9-a813-4396-9dc2-1633b8385598",
+        "pid": 53,
+        "time": 1798726404817
+      },
+      {
+        "event": "write",
+        "key": "a9ef10b9-a813-4396-9dc2-1633b8385598",
+        "pid": 53,
+        "time": 1798726406533,
+        "bytes": 159
+      },
+      {
+        "event": "callback",
+        "key": "a9ef10b9-a813-4396-9dc2-1633b8385598",
+        "pid": 53,
+        "time": 1798726406534,
+        "bytes": 159
+      },
+      {
+        "event": "write",
+        "key": "a9ef10b9-a813-4396-9dc2-1633b8385598",
+        "pid": 53,
+        "time": 1798726406622,
+        "bytes": 387
+      },
+      {
+        "event": "callback",
+        "key": "a9ef10b9-a813-4396-9dc2-1633b8385598",
+        "pid": 53,
+        "time": 1798726406622,
+        "bytes": 387
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc72-c8ec-7ce2-b7aa-04bbfc1effd7",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "744277c2ea4f1692a7472622aef5297f8695b1c2d0c475162e84043ea2d4260b",
+    "gateSha256": "fbf7fc5c9ceb762f2187cd829b25e04433d5a327feef118ab53c23d9ec27d040"
+  },
+  {
+    "id": "sdk-2",
+    "version": "0.172.0",
+    "sharing": "default",
+    "flag": "false",
+    "uuid": "c4ac51a3-2265-4f3f-9569-2e79f6682482",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "initialize"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "19eb9edb-00ad-4ff4-a1ba-43320a233ecf",
+        "pid": 55,
+        "time": 1798726405813
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc72-cbc1-70a2-9fdf-1de2a74e295d",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "7e28ffb404ba9ced2cffc09307ac93339196598f35e554a8bc3bd1c4704d2b1a",
+    "gateSha256": "bb10a795601645db20b35f55b6a6c554b56f30cb7c9df7ba008313f352590a6b"
+  },
+  {
+    "id": "sdk-3",
+    "version": "0.172.0",
+    "sharing": "default",
+    "flag": "false",
+    "uuid": "9037b484-9793-4228-92c7-9420c6c91c22",
+    "status": "NOT_EXERCISED",
+    "methods": [],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "e8b21e14-0f27-4639-bc5f-3a783b13970b",
+        "pid": 56,
+        "time": 1798726406111
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc72-cb9a-77a3-b570-912fec972dea",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "accee1140dee3d5726858a4de7cee9cb86332f71996f01bb3afbc9852be2597d",
+    "gateSha256": "6c8adde4db63833b86e75a39e8b7e124547c4ad7fd577a8e25472eedaf7c3992"
+  },
+  {
+    "id": "sdk-4",
+    "version": "0.173.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "7c099925-ad71-44b9-a783-4541d907710c",
+    "status": "NOT_EXERCISED",
+    "methods": [],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "becfc401-f65c-4b68-84d5-82358cf94476",
+        "pid": 65,
+        "time": 1798726421328
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-08af-7c90-963c-1ee02ba600b1",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "dfd18b9e1afbe31667f6999f2dce4534252abe19b461d90d9a65009580357ef9",
+    "gateSha256": "08774d26a3521811585993a015073dc302a207c5881eae23102a6a6ce5347d17"
+  },
+  {
+    "id": "sdk-5",
+    "version": "0.173.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "bb3c0bc9-65d5-49d7-9ece-f16bc75aba2e",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "server/discover",
+      "tools/list"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "5f28d0c8-191b-4b6a-9b50-8586f02cedaa",
+        "pid": 61,
+        "time": 1798726420534
+      },
+      {
+        "event": "write",
+        "key": "5f28d0c8-191b-4b6a-9b50-8586f02cedaa",
+        "pid": 61,
+        "time": 1798726422910,
+        "bytes": 254
+      },
+      {
+        "event": "callback",
+        "key": "5f28d0c8-191b-4b6a-9b50-8586f02cedaa",
+        "pid": 61,
+        "time": 1798726422910,
+        "bytes": 254
+      },
+      {
+        "event": "write",
+        "key": "5f28d0c8-191b-4b6a-9b50-8586f02cedaa",
+        "pid": 61,
+        "time": 1798726423024,
+        "bytes": 524
+      },
+      {
+        "event": "callback",
+        "key": "5f28d0c8-191b-4b6a-9b50-8586f02cedaa",
+        "pid": 61,
+        "time": 1798726423025,
+        "bytes": 524
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-0638-7463-b219-75806958a09f",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "dfe8f931dbb7a9fa6baf13a2f0d6c67f1a6360c6423a897d3857a94dd8fe69ab",
+    "gateSha256": "d5359668a6e3fcee2ef5f19ecc954cd18e4090745fe64a4117becfb767e423ab"
+  },
+  {
+    "id": "sdk-6",
+    "version": "0.173.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "ccccffe1-f073-42bd-bddc-621a2cceb61e",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "server/discover",
+      "tools/list"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "1f3de669-27af-4036-8f88-0b80ca4222dc",
+        "pid": 54,
+        "time": 1798726422536
+      },
+      {
+        "event": "write",
+        "key": "1f3de669-27af-4036-8f88-0b80ca4222dc",
+        "pid": 54,
+        "time": 1798726424067,
+        "bytes": 254
+      },
+      {
+        "event": "callback",
+        "key": "1f3de669-27af-4036-8f88-0b80ca4222dc",
+        "pid": 54,
+        "time": 1798726424067,
+        "bytes": 254
+      },
+      {
+        "event": "write",
+        "key": "1f3de669-27af-4036-8f88-0b80ca4222dc",
+        "pid": 54,
+        "time": 1798726424120,
+        "bytes": 524
+      },
+      {
+        "event": "callback",
+        "key": "1f3de669-27af-4036-8f88-0b80ca4222dc",
+        "pid": 54,
+        "time": 1798726424120,
+        "bytes": 524
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-0ccf-7473-bb8d-3e4a88571f09",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "9c0ed44d357471a348390c7b8955240585294ed33b38a4ab4a465eeb41f7c68a",
+    "gateSha256": "8613d2a09cc0a176e9ac4e48cce178e2442d1c6bc7587b2402e616fca313c97a"
+  },
+  {
+    "id": "sdk-7",
+    "version": "0.174.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "5d9e75de-60e5-41f3-b55b-42465cd7a0c2",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "server/discover"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": true,
+    "events": [
+      {
+        "event": "start",
+        "key": "d13df519-55db-4f6c-a045-aba954031fbc",
+        "pid": 57,
+        "time": 1798726435611
+      },
+      {
+        "event": "write",
+        "key": "d13df519-55db-4f6c-a045-aba954031fbc",
+        "pid": 57,
+        "time": 1798726437350,
+        "bytes": 254
+      },
+      {
+        "event": "callback",
+        "key": "d13df519-55db-4f6c-a045-aba954031fbc",
+        "pid": 57,
+        "time": 1798726437350,
+        "bytes": 254,
+        "error": "EPIPE"
+      },
+      {
+        "event": "stdout-close",
+        "key": "d13df519-55db-4f6c-a045-aba954031fbc",
+        "pid": 57,
+        "time": 1798726437358
+      },
+      {
+        "event": "exit",
+        "key": "d13df519-55db-4f6c-a045-aba954031fbc",
+        "pid": 57,
+        "time": 1798726437359,
+        "code": 0
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-4072-74f3-80a5-8f546ffd3110",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "363d6fc258af740aeff584929d80443511baafd8bb2a9d152d70673209b90408",
+    "gateSha256": "8f9dbcaf7ca5d0f30ffe78927c1a5e5d0d75784712b41ffb670741a1157ecdb0"
+  },
+  {
+    "id": "sdk-8",
+    "version": "0.174.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "759c8e27-fa13-4a5c-b636-b8c558414817",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "server/discover",
+      "tools/list",
+      "tools/call"
+    ],
+    "calls": [
+      {
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "tool": "weather",
+        "callId": "call-1",
+        "id": 2,
+        "payload": 9,
+        "frame": 187,
+        "line": 186,
+        "sha256": "74e2e531996f4201cadda7102f042e9bf34d13cc893c85b44261b573b2b2da07"
+      }
+    ],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "Oslo: 21C",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726437423
+      },
+      {
+        "event": "write",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438450,
+        "bytes": 254
+      },
+      {
+        "event": "callback",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438450,
+        "bytes": 254
+      },
+      {
+        "event": "write",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438558,
+        "bytes": 524
+      },
+      {
+        "event": "callback",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438558,
+        "bytes": 524
+      },
+      {
+        "event": "write",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438827,
+        "bytes": 187
+      },
+      {
+        "event": "callback",
+        "key": "6e8aadaf-939e-4ecf-8632-0d4135777a40",
+        "pid": 55,
+        "time": 1798726438827,
+        "bytes": 187
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-4599-7c50-b9af-ee52838dfe54",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "aa78cd7afb5a8e0fe362db7486ec741de3b16f513d359f6270135817f5ead070",
+    "gateSha256": "96477211a8cb85876ef7ac4b99f66f5a9d47fbd39707e75e42e6a0ce82bd20a0"
+  },
+  {
+    "id": "sdk-9",
+    "version": "0.174.0",
+    "sharing": "default",
+    "flag": "true",
+    "uuid": "51048b3b-ee8d-4dea-9acb-1b287069b5eb",
+    "status": "CLOSED_CHAIN",
+    "methods": [
+      "server/discover",
+      "tools/list",
+      "tools/call"
+    ],
+    "calls": [
+      {
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "tool": "big_output",
+        "callId": "call-0",
+        "id": 2,
+        "payload": 9000000,
+        "frame": 9000178,
+        "line": 9000177,
+        "sha256": "ff4089a78bead08214ffa6061bdd8529bca849c8d6d367093ab8d9bbac3740fa"
+      }
+    ],
+    "available": true,
+    "closed": [
+      true,
+      true
+    ],
+    "weather": "tool call error: tool call failed for `lab/weather`\n\nCaused by:\n    Transport closed",
+    "warnings": [
+      "2026-12-31T14:14:00.705751Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport"
+    ],
+    "epipe": true,
+    "events": [
+      {
+        "event": "start",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726438852
+      },
+      {
+        "event": "write",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726439435,
+        "bytes": 254
+      },
+      {
+        "event": "callback",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726439436,
+        "bytes": 254
+      },
+      {
+        "event": "write",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726439451,
+        "bytes": 524
+      },
+      {
+        "event": "callback",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726439451,
+        "bytes": 524
+      },
+      {
+        "event": "write",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726440538,
+        "bytes": 9000178
+      },
+      {
+        "event": "stdin-end",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726440706
+      },
+      {
+        "event": "callback",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726440714,
+        "bytes": 9000178,
+        "error": "EPIPE"
+      },
+      {
+        "event": "stdout-close",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726440715
+      },
+      {
+        "event": "exit",
+        "key": "46db7b34-22e4-4b90-b716-ba5573a4fed1",
+        "pid": 67,
+        "time": 1798726440716,
+        "code": 0
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-4d49-7851-83f6-b6e13209b8e0",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "eb127df307d7b2a5bf94bf335ce014afb951fdf989c68c629fad12a350feb1db",
+    "gateSha256": "f328d51772d0522011fa65500fe87e9d37041ebc144dff21fa6f03d4053f7ace"
+  },
+  {
+    "id": "sdk-10",
+    "version": "0.174.0",
+    "sharing": "off",
+    "flag": "false",
+    "uuid": "269a624b-aa0f-4b62-8639-0ef89d270bb1",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "initialize",
+      "notifications/initialized",
+      "tools/list"
+    ],
+    "calls": [],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "unsupported call: mcp__labweather",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "3db6f3d5-3da2-40d0-be4a-d5e4f6882d8a",
+        "pid": 51,
+        "time": 1798726447405
+      },
+      {
+        "event": "write",
+        "key": "3db6f3d5-3da2-40d0-be4a-d5e4f6882d8a",
+        "pid": 51,
+        "time": 1798726448633,
+        "bytes": 159
+      },
+      {
+        "event": "callback",
+        "key": "3db6f3d5-3da2-40d0-be4a-d5e4f6882d8a",
+        "pid": 51,
+        "time": 1798726448633,
+        "bytes": 159
+      },
+      {
+        "event": "write",
+        "key": "3db6f3d5-3da2-40d0-be4a-d5e4f6882d8a",
+        "pid": 51,
+        "time": 1798726448713,
+        "bytes": 387
+      },
+      {
+        "event": "callback",
+        "key": "3db6f3d5-3da2-40d0-be4a-d5e4f6882d8a",
+        "pid": 51,
+        "time": 1798726448713,
+        "bytes": 387
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-6f51-7683-9ec3-61f50d486b01",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "75f4a4965ec715b51aa79e7126a8b00fcb13d475b733b8efe4b272a6b4fdd1e4",
+    "gateSha256": "7a978d767e0d684f3bf04cc24dbb5bfc6127d16b1a298192873db3f8d833895d"
+  },
+  {
+    "id": "sdk-11",
+    "version": "0.174.0",
+    "sharing": "off",
+    "flag": "false",
+    "uuid": "725b1a96-94a7-4c3d-a99b-4fe2b7edb994",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "initialize",
+      "notifications/initialized",
+      "tools/list",
+      "tools/call"
+    ],
+    "calls": [
+      {
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "tool": "weather",
+        "callId": "call-1",
+        "id": 2,
+        "payload": 9,
+        "frame": 83,
+        "line": 82,
+        "sha256": "52af63e23f418cb5e16bd3b26b834d2017a5bd9541dbf2aab7d6bc756988ca8b"
+      }
+    ],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "Oslo: 21C",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726452026
+      },
+      {
+        "event": "write",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453156,
+        "bytes": 159
+      },
+      {
+        "event": "callback",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453158,
+        "bytes": 159
+      },
+      {
+        "event": "write",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453216,
+        "bytes": 387
+      },
+      {
+        "event": "callback",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453217,
+        "bytes": 387
+      },
+      {
+        "event": "write",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453358,
+        "bytes": 83
+      },
+      {
+        "event": "callback",
+        "key": "68d0c783-bdd3-4b26-9582-f6642563094f",
+        "pid": 55,
+        "time": 1798726453358,
+        "bytes": 83
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-81ae-7c40-86d9-3ee645788111",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "0fcca768687e6d873ad7e9631fb507d80fb01684e4963400de7b401a08eac21c",
+    "gateSha256": "e00e27521589cd9ce97bdf7b4e3f9e9748a6ec84fe88253282a1408f54cedaf4"
+  },
+  {
+    "id": "sdk-12",
+    "version": "0.174.0",
+    "sharing": "off",
+    "flag": "false",
+    "uuid": "0f045011-9e00-4421-9325-aaabe8f55721",
+    "status": "NOT_EXERCISED",
+    "methods": [
+      "initialize",
+      "notifications/initialized",
+      "tools/list",
+      "tools/call"
+    ],
+    "calls": [
+      {
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "tool": "weather",
+        "callId": "call-1",
+        "id": 2,
+        "payload": 9,
+        "frame": 83,
+        "line": 82,
+        "sha256": "52af63e23f418cb5e16bd3b26b834d2017a5bd9541dbf2aab7d6bc756988ca8b"
+      }
+    ],
+    "available": false,
+    "closed": [
+      false,
+      false
+    ],
+    "weather": "Oslo: 21C",
+    "warnings": [],
+    "epipe": false,
+    "events": [
+      {
+        "event": "start",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726451746
+      },
+      {
+        "event": "write",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726452924,
+        "bytes": 159
+      },
+      {
+        "event": "callback",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726452932,
+        "bytes": 159
+      },
+      {
+        "event": "write",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726453033,
+        "bytes": 387
+      },
+      {
+        "event": "callback",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726453033,
+        "bytes": 387
+      },
+      {
+        "event": "write",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726453250,
+        "bytes": 83
+      },
+      {
+        "event": "callback",
+        "key": "ba421cb3-a079-472c-93c3-0da9a9dc51eb",
+        "pid": 58,
+        "time": 1798726453250,
+        "bytes": 83
+      }
+    ],
+    "code": 0,
+    "session": "01a2cc73-80f3-7660-952c-1dbc516bb280",
+    "remaining": [
+      "1"
+    ],
+    "sha256": "01f996a20782848a0617a90f4006fbdc306486630bef1a026283b392453d0210",
+    "gateSha256": "68aa8cf17f6e14c27be02c925d973c1c4c905cab7b8f9daf3ee475ae8b447d42"
+  }
+]

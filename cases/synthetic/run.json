@@ -1,0 +1,109 @@
+{
+  "source": "SYNTHETIC",
+  "caseId": "echo-01",
+  "version": "synthetic-v1",
+  "events": [
+    {
+      "type": "request",
+      "requestId": "r1"
+    },
+    {
+      "type": "response",
+      "requestId": "r1",
+      "call_id": "a",
+      "tool": "echo"
+    },
+    {
+      "type": "connection_open",
+      "instance": "socket1"
+    },
+    {
+      "type": "call",
+      "call_id": "a",
+      "connection": "local",
+      "generation": 1,
+      "id": 7,
+      "instance": "socket1",
+      "tool": "echo",
+      "payload": "你好",
+      "startedMs": 10
+    },
+    {
+      "type": "return",
+      "connection": "local",
+      "generation": 1,
+      "id": 7,
+      "result": "transport_error",
+      "instance": "socket1",
+      "errorSource": "transport"
+    },
+    {
+      "type": "request",
+      "requestId": "r2",
+      "call_id": "a"
+    },
+    {
+      "type": "response",
+      "requestId": "r2",
+      "call_id": "b",
+      "tool": "echo"
+    },
+    {
+      "type": "connection_close",
+      "instance": "socket1"
+    },
+    {
+      "type": "connection_open",
+      "instance": "socket2"
+    },
+    {
+      "type": "call",
+      "call_id": "b",
+      "connection": "local",
+      "generation": 2,
+      "id": 7,
+      "instance": "socket2",
+      "tool": "echo",
+      "payload": "你好",
+      "startedMs": 20
+    },
+    {
+      "type": "return",
+      "connection": "local",
+      "generation": 2,
+      "id": 7,
+      "result": "ok",
+      "instance": "socket2",
+      "output": "你好"
+    },
+    {
+      "type": "request",
+      "requestId": "r3",
+      "call_id": "b"
+    },
+    {
+      "type": "response",
+      "requestId": "r3",
+      "done": true
+    },
+    {
+      "type": "exit",
+      "code": 0
+    }
+  ],
+  "runId": "trial1",
+  "instances": [
+    {
+      "instance": "socket1",
+      "connection": "local",
+      "generation": 1,
+      "openedFor": "a"
+    },
+    {
+      "instance": "socket2",
+      "connection": "local",
+      "generation": 2,
+      "openedFor": "b"
+    }
+  ]
+}

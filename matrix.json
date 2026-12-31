@@ -1,0 +1,268 @@
+{
+  "issue": 65857,
+  "hypothesis": "UNVERIFIED",
+  "targets": [
+    {
+      "version": "0.172.0",
+      "directory": "targets/0.172.0",
+      "sha256": null
+    },
+    {
+      "version": "0.173.0",
+      "directory": "targets/0.173.0",
+      "sha256": null
+    },
+    {
+      "version": "0.174.0",
+      "directory": "targets/0.174.0",
+      "sha256": null
+    }
+  ],
+  "lineBoundaries": [
+    8388607,
+    8388608,
+    8388609
+  ],
+  "runs": [
+    {
+      "id": "plan-1",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-2",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-3",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-4",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-5",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-6",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-7",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-8",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-9",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-10",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-11",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-12",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-13",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-14",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-15",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-16",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-17",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-18",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-19",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-20",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-21",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-22",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-23",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 2,
+      "status": "PLANNED"
+    },
+    {
+      "id": "plan-24",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "PLANNED"
+    }
+  ]
+}

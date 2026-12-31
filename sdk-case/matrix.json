@@ -1,0 +1,153 @@
+{
+  "issue": 65857,
+  "order": [
+    "big_output",
+    "weather"
+  ],
+  "runs": [
+    {
+      "id": "sdk-1",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 1,
+      "status": "NOT_EXERCISED"
+    },
+    {
+      "id": "sdk-2",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "BOTH_OK"
+    },
+    {
+      "id": "sdk-3",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": null,
+      "responseFrameBytes": null,
+      "repetition": 3,
+      "status": "NOT_EXERCISED"
+    },
+    {
+      "id": "sdk-4",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 1,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-5",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 2,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-6",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 3,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-7",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 1,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-8",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 2,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-9",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000177,
+      "responseFrameBytes": 9000178,
+      "repetition": 3,
+      "status": "CLOSED_CHAIN"
+    },
+    {
+      "id": "sdk-10",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "BOTH_OK"
+    },
+    {
+      "id": "sdk-11",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "BOTH_OK"
+    },
+    {
+      "id": "sdk-12",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 3,
+      "status": "BOTH_OK"
+    }
+  ],
+  "supplement": [
+    {
+      "id": "extra-1",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "BOTH_OK",
+      "series": "serial follow-up"
+    },
+    {
+      "id": "extra-2",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "BOTH_OK",
+      "series": "serial follow-up"
+    }
+  ]
+}

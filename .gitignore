@@ -1,0 +1,13 @@
+/targets/
+/lab/sdk/node_modules/
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+.codex/
+/qa/
+/inspect-*/
+/sdk-case/recheck*/
+/case71611/tui/original/
+/case71611/tui/recheck*/

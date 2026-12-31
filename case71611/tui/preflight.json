@@ -1,0 +1,23 @@
+{
+  "probe": {
+    "actual": "codex-cli 0.180.0",
+    "flags": [
+      "--disable",
+      "daemon_auto_start",
+      "--no-alt-screen"
+    ],
+    "default": "daemon_auto_start                        stable             true",
+    "disabled": "daemon_auto_start                        stable             false"
+  },
+  "inputs": {
+    "targets/0.180.0/cli.tgz": "VERIFIED",
+    "targets/0.180.0/codex": "VERIFIED",
+    "targets/tmux/usr/bin/tmux": "VERIFIED",
+    "case71611/tui/original/config.toml": "VERIFIED",
+    "case71611/tui/original/fake_mcp.py": "VERIFIED",
+    "case71611/tui/original/issue.md": "VERIFIED",
+    "case71611/tui/original/npmwrap.sh": "VERIFIED"
+  },
+  "status": "READY",
+  "scope": "input inventory only; isolation launcher checks pinned hashes"
+}

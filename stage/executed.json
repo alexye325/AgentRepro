@@ -1,0 +1,316 @@
+{
+  "issue": 65857,
+  "hypothesis": "UNVERIFIED",
+  "targets": [
+    {
+      "version": "0.172.0",
+      "directory": "targets/0.172.0",
+      "sha256": "ad83b94c093f0cdd8176a6bc8005a461bdf23a759863e157d40f562b8a9d664d"
+    },
+    {
+      "version": "0.173.0",
+      "directory": "targets/0.173.0",
+      "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+    },
+    {
+      "version": "0.174.0",
+      "directory": "targets/0.174.0",
+      "sha256": "3ad531ae35b6619a9a6545d8d337aefb6efe9a63c7595da813a2c1e837944c1f"
+    }
+  ],
+  "lineBoundaries": [
+    8388607,
+    8388608,
+    8388609
+  ],
+  "runs": [
+    {
+      "id": "plan-1",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "ae205a7dbf67ebd9e1787bdd91f51f143b24bb6511f7b857ee8c7d6c04e60abb"
+    },
+    {
+      "id": "plan-2",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "a9965b9cdc62f501cf2c62533c9bd1a896c114312c7b6fe5d7f2bf740dcc00f0"
+    },
+    {
+      "id": "plan-3",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "88e159e31eb2896c1daa452ee0c180e54b5a41ebb00d8face4cfdffce3ee5af4"
+    },
+    {
+      "id": "plan-4",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "3e59e1cce1a4d11b0a470edbe930654e9aea18b5616d33cc2ddf549640b30a2d"
+    },
+    {
+      "id": "plan-5",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "7dad974c6410ecca546eda86573c1bc9c2913c71c7007db8b41c9abf7ef3a8f3"
+    },
+    {
+      "id": "plan-6",
+      "version": "0.172.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "fa31194ac2352016bd6b18b5540759b6a51ee74a30bdcae93ca2c465313bcca9"
+    },
+    {
+      "id": "plan-7",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "765ce7f6046b2d1eaaaf2de8016896191a1f252c2369ad8e8a53e12ef4bede06"
+    },
+    {
+      "id": "plan-8",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "4faac8dcb6a39906fbbcecf43489d9b9cb47438f7e2730f80e339026082b4d20"
+    },
+    {
+      "id": "plan-9",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "f1231393c24da26ef650e13714987de884a631d6fde3cf262c269e8765de020c"
+    },
+    {
+      "id": "plan-10",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "01ebd446699da8967700b554e0af2aa2af1b4c4ed9cace922bebfe01873afe75"
+    },
+    {
+      "id": "plan-11",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "3ac38cf35292292a04830706a9a4b05cb7aef965ea44bce4ab9caff73840d193"
+    },
+    {
+      "id": "plan-12",
+      "version": "0.173.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "85266b5c6c85c1778640d035451f9dda3940744e0797f7c01a8f03c0f6cc7f70"
+    },
+    {
+      "id": "plan-13",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "955c9b069c45ee9ce5d7efc4da78a5412d901c540db394ebcc550421f5cf5eac"
+    },
+    {
+      "id": "plan-14",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "9e70003dd6337b1466ea348866c3a627a43d18d1d551d6a88c42e33159e4f8b7"
+    },
+    {
+      "id": "plan-15",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "85737934381505ac2937910f5877756fb0c53084d30cbf119cfa1314389d9660"
+    },
+    {
+      "id": "plan-16",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "90dbc4b7c5ccd83889025840c31631557fd36d516b21c8593ed5aeade7f753a8"
+    },
+    {
+      "id": "plan-17",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "8802a58d6f9dcfc755359b52f3c07fa0ca8cd4625106d8a2319f9d5edf2fee20"
+    },
+    {
+      "id": "plan-18",
+      "version": "0.174.0",
+      "sharing": "default",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "1748c4ed233e971599237222d1608b2ace27f9fe24ba2a81fd4b6bbd29f1e372"
+    },
+    {
+      "id": "plan-19",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "c1fb1a325fd7fdd0e21cdc8234c6eff8bcfd03dc375722218d931f4f8a91a8fe"
+    },
+    {
+      "id": "plan-20",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "d95123ee318da1412f11c158577c9b24c2bbb5d63946a6083f2641343ddc613e"
+    },
+    {
+      "id": "plan-21",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 8000000,
+      "responseLineBytes": 8000073,
+      "responseFrameBytes": 8000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "050246398defcc335e10c7eda09d83e47ed6b8a7d42e7664cc4e627a40cf203a"
+    },
+    {
+      "id": "plan-22",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 1,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "5869afe57ab96dba483107765aec86b98cbaf2dda6aa7c469dd3a833e00b60c1"
+    },
+    {
+      "id": "plan-23",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 2,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "1ce2527184cea2749842e7c6fd247438e238c3c85f454450deae0e2f38aefd0a"
+    },
+    {
+      "id": "plan-24",
+      "version": "0.174.0",
+      "sharing": "off",
+      "payloadBytes": 9000000,
+      "responseLineBytes": 9000073,
+      "responseFrameBytes": 9000074,
+      "repetition": 3,
+      "status": "EXECUTED",
+      "result": "THREE_OK_SAME_PROCESS",
+      "recordSha256": "5fe8fe16fcaa666a44837783ed3aeeddb5eb25a9bb770098691953513c66c568"
+    }
+  ]
+}

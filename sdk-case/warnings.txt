@@ -1,0 +1,6 @@
+sdk-4 2026-12-31T12:22:46.015866Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport
+sdk-5 2026-12-31T12:22:46.782469Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport
+sdk-6 2026-12-31T12:22:47.874227Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport
+sdk-7 2026-12-31T12:22:56.908616Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport
+sdk-8 2026-12-31T12:22:56.305581Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport
+sdk-9 2026-12-31T12:22:57.678748Z  WARN codex_rmcp_client::bounded_stdio_transport: MCP stdio line exceeds 8388608 bytes (node); closing transport

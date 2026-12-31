@@ -1,0 +1,221 @@
+{
+  "version": "0.180.0",
+  "rows": [
+    {
+      "id": "SIGKILL-1",
+      "uuid": "df14c641-c7d5-4e14-85c6-fed0c1e01064",
+      "cli": 19,
+      "wrapper": 83,
+      "child": 86,
+      "pipes": [
+        "pipe:[59096]",
+        "pipe:[59097]"
+      ],
+      "outputs": [
+        "pid=86 ppid=83",
+        "pid=86 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 2013,
+      "afterMs": 401,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "54e5db6fbe31a301fe54d466b99f829d28847ad4168fc97af9f54824202aebc8",
+      "gateSha256": "cb4bc13cc19177d922950f84c55bfd5771f2548238c4b900767b34225352cea5"
+    },
+    {
+      "id": "SIGKILL-2",
+      "uuid": "c59d1285-2f39-4aae-adfe-4e5c4774ccbc",
+      "cli": 19,
+      "wrapper": 96,
+      "child": 98,
+      "pipes": [
+        "pipe:[62858]",
+        "pipe:[62859]"
+      ],
+      "outputs": [
+        "pid=98 ppid=96",
+        "pid=98 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 2085,
+      "afterMs": 400,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "511f912ca46cc1ab1828c05ae95bc397d578242bcbf6dd2427a63f49da5c288a",
+      "gateSha256": "c2377a3001f762d6672f0fb62562327cc1bc9b36e1824dd99ef3c4fe6340f48f"
+    },
+    {
+      "id": "SIGKILL-3",
+      "uuid": "7d33c1ad-92c0-4e12-8d2c-fe6a8bf56fbf",
+      "cli": 19,
+      "wrapper": 75,
+      "child": 86,
+      "pipes": [
+        "pipe:[63989]",
+        "pipe:[63990]"
+      ],
+      "outputs": [
+        "pid=86 ppid=75",
+        "pid=86 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 1915,
+      "afterMs": 401,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "4d299edd737c2144f22f2e4e006a5d01aae8b66f4fe4e769e4d38ee9973228ca",
+      "gateSha256": "ec2c6ab0c727c83b2896c48f8457f3e59ad420fac587f6c373ea2be993d478ed"
+    },
+    {
+      "id": "SIGTERM-1",
+      "uuid": "bc4da4a5-de23-49c8-a49b-ec123ae85ef3",
+      "cli": 19,
+      "wrapper": 86,
+      "child": 88,
+      "pipes": [
+        "pipe:[59112]",
+        "pipe:[59113]"
+      ],
+      "outputs": [
+        "pid=88 ppid=86",
+        "pid=88 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 2008,
+      "afterMs": 400,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "9864cc345acb8e3cbfc8c86c1f77e9f6496c3e64c90d91387beacc0f1b2204a5",
+      "gateSha256": "fffb526be78615c2bb856da423e8f31d262d4cd3f9dd8529f2505f062f6993d4"
+    },
+    {
+      "id": "SIGTERM-2",
+      "uuid": "4b898a81-54e8-4683-90a9-95335d6c4124",
+      "cli": 19,
+      "wrapper": 90,
+      "child": 92,
+      "pipes": [
+        "pipe:[62867]",
+        "pipe:[62868]"
+      ],
+      "outputs": [
+        "pid=92 ppid=90",
+        "pid=92 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 2031,
+      "afterMs": 401,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "734f225dcf929c50945af4c9b325bddcfeb504c0744f58fa32c6d667c8aaea02",
+      "gateSha256": "9f2608c7c3d481565d82f4932c47c3fe996d908108a8f1fbc5a4536654d36feb"
+    },
+    {
+      "id": "SIGTERM-3",
+      "uuid": "2526e714-07aa-42b4-8229-f1de718750f8",
+      "cli": 19,
+      "wrapper": 83,
+      "child": 90,
+      "pipes": [
+        "pipe:[63401]",
+        "pipe:[63402]"
+      ],
+      "outputs": [
+        "pid=90 ppid=83",
+        "pid=90 ppid=1",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed",
+        "tool call error: tool call failed for `fake/whoami`\n\nCaused by:\n    Transport closed"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "CHAIN_OBSERVED",
+      "lastZms": 2012,
+      "afterMs": 401,
+      "wrapperAfter": "absent",
+      "pipesAfter": [],
+      "sha256": "1c7656ec13cf7026dfc072b2f175536c5d9a365076cbd2a732f86dfce502fc03",
+      "gateSha256": "b9dacf265dba5a9dc9583ce25fcd251b54b0f0c96365c10b2ee2fb4df904c6c4"
+    },
+    {
+      "id": "normal-1",
+      "uuid": "25c473da-d895-4c13-a234-76e5e04e8438",
+      "cli": 19,
+      "wrapper": 90,
+      "child": 92,
+      "pipes": [
+        "pipe:[59089]",
+        "pipe:[59090]"
+      ],
+      "outputs": [
+        "pid=92 ppid=90",
+        "pid=92 ppid=90"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "NORMAL_CLEAN",
+      "sha256": "7d93b43dd8180b95bdcad189e809bfabfec55ea7efb563ce89f16548cc699971",
+      "gateSha256": "10945189980f7eef2b3abad8bffd06b99d288cd02483209827abc88df7b67802"
+    },
+    {
+      "id": "normal-2",
+      "uuid": "b62a7d41-fa3a-43b8-92c8-d986314af356",
+      "cli": 19,
+      "wrapper": 86,
+      "child": 88,
+      "pipes": [
+        "pipe:[62634]",
+        "pipe:[62635]"
+      ],
+      "outputs": [
+        "pid=88 ppid=86",
+        "pid=88 ppid=86"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "NORMAL_CLEAN",
+      "sha256": "3ca864f098775ec791158d781ceb05fbe57093327642227e343e5379ac895bc5",
+      "gateSha256": "f38c2f5534b8383e70b13dddac886b5f07ad86e507b4eebcf245a4dcb6a86060"
+    },
+    {
+      "id": "normal-3",
+      "uuid": "41ccd09c-8bf3-4451-98b3-03fe50b63291",
+      "cli": 19,
+      "wrapper": 86,
+      "child": 88,
+      "pipes": [
+        "pipe:[63733]",
+        "pipe:[63734]"
+      ],
+      "outputs": [
+        "pid=88 ppid=86",
+        "pid=88 ppid=86"
+      ],
+      "eof": false,
+      "clean": true,
+      "status": "NORMAL_CLEAN",
+      "sha256": "c727950128ac97cabbb22a91f498ff7c232dadf38838c60b5adff5b0c7ac4d3c",
+      "gateSha256": "c2fb46c8b69b824bad57dae1836413ab30d4378f7df8e8d490b7be3df1355b27"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "schema": 3,
+    "id": "echo-01",
+    "version": "synthetic-v1",
+    "fixture": "echo",
+    "repeat": 1,
+    "timeoutMs": 5000,
+    "steps": [
+      "echo",
+      "echo"
+    ],
+    "requestPayloadBytes": 6,
+    "responsePayloadBytes": 6
+  }
+]

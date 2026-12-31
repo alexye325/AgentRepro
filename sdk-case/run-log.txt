@@ -1,0 +1,12 @@
+sdk-1 0.172.0 mcp_connection_sharing                   under development  false 0 3 5 ae352d6bc4815e6c2c60cf36fdc77e1a688a78b748ad790a1b64b06a494babe6
+sdk-3 0.172.0 mcp_connection_sharing                   under development  false 0 3 5 571ce9927b6e8460455b2c693d0d5fd4289fd98fb72e7480b9c4fa926820ea05
+sdk-2 0.172.0 mcp_connection_sharing                   under development  false 0 3 5 62d47410517ec2d94f701078ffce9a930b7799c6f11f475b66c0e357da0d93a6
+sdk-4 0.173.0 mcp_connection_sharing                   stable             true 0 3 5 fb6ed7ffbc3e3b2a440177fd71b5457e16823a5b0e9c9fe886182b582be5da94
+sdk-5 0.173.0 mcp_connection_sharing                   stable             true 0 3 5 3cd3f5ee88e6fba97c706352d194eaf3cfa865d6a8772f15fc8c85ee98ad041c
+sdk-6 0.173.0 mcp_connection_sharing                   stable             true 0 3 5 8241ed84d6fabf9f210b56024dab85bea1b69bde14c8d83d316b7538723f3b61
+sdk-8 0.174.0 mcp_connection_sharing                   stable             true 0 3 5 9c14ce40ef8eaba8a4ae9192cd19bf37619a2f40a8726a6dc72a55dbabeb8e8f
+sdk-7 0.174.0 mcp_connection_sharing                   stable             true 0 3 5 6f246a8a09b0117dc0e50c4fdd02259f59e3b220a566288aa942045bc00fe6c7
+sdk-9 0.174.0 mcp_connection_sharing                   stable             true 0 3 5 9c6b6b0f26a3e018c38d6a3812b9d285eb4193c27e8715c93e567871c3f9f833
+sdk-10 0.174.0 mcp_connection_sharing                   stable             false 0 3 5 78262d5f0661fdca73dcd1efec99b3481b49e747b23606d6abbdc7dd498122df
+sdk-11 0.174.0 mcp_connection_sharing                   stable             false 0 3 5 7631a6c2520b455f061a5b2ef778302e81283396d765fc4733d63288a3d19eb8
+sdk-12 0.174.0 mcp_connection_sharing                   stable             false 0 3 5 dbfeeae7ad2eb6276091cde274499439a07e54724324f7626094684e865550f5
